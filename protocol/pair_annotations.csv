@@ -1,0 +1,2897 @@
+pair_id,parent_country_raw,child_country_raw,parent_language_raw,child_language_raw,same_video,family_key
+P0001,USA,USA,English,English,0,G0143
+P0002,USA,USA,English,English,0,G0143
+P0003,USA,USA,English,English,0,G0490
+P0004,USA,USA,English,English,0,G1246
+P0005,USA,USA,English,English,0,G1246
+P0006,USA,USA,English,English,0,G0463
+P0007,USA,USA,English,English,0,G0243
+P0008,USA,USA,English,English,1,G0197
+P0009,USA,USA,English,English,0,G0879
+P0010,USA,USA,English,English,0,G1238
+P0011,USA,USA,English,English,0,G1035
+P0012,USA,USA,English,English,0,G1186
+P0013,USA,USA,English,English,0,G1186
+P0014,USA,USA,English,English,0,G1186
+P0015,USA,USA,English,English,0,G1186
+P0016,USA,USA,English,English,0,G0418
+P0017,USA,USA,English,English,0,G0418
+P0018,USA,USA,English,English,0,G0418
+P0019,USA,USA,English,English,0,G0354
+P0020,Bahamas,USA,English,English,1,G1456
+P0021,Bahamas,USA,English,English,0,G1456
+P0022,Bahamas,USA,English,English,0,G1456
+P0023,USA,USA,English,English,0,G0230
+P0024,USA,USA,English,English,0,G0230
+P0025,USA,USA,English,English,0,G0230
+P0026,USA,USA,English,English,0,G0918
+P0027,USA,USA,English,English,0,G0918
+P0028,USA,USA,English,English,0,G0918
+P0029,USA,USA,English,English,0,G0918
+P0030,USA,USA,English,English,0,G0286
+P0031,England,England,English,English,0,G0277
+P0032,England,England,English,English,0,G0277
+P0033,England,England,English,English,0,G0277
+P0034,France,France,French,French,0,G1170
+P0035,France,France,French,French,0,G1170
+P0036,Liberia,USA,English,English,0,G0282
+P0037,Italy,Italy,Italian,Italian,0,G1196
+P0038,Italy,Italy,Italian,Italian,0,G1196
+P0039,Iceland,Iceland,Icelandic,Icelandic,0,G0438
+P0040,England,England,English,English,0,G0720
+P0041,England,England,English,English,0,G1132
+P0042,Argentina,Argentina,Spanish,Spanish,0,G0609
+P0043,Argentina,Argentina,Spanish,Spanish,0,G0609
+P0044,Argentina,Argentina,Spanish,Spanish,0,G0609
+P0045,Romania,Romania,Romanian,Romanian,0,G1084
+P0046,Romania,Romania,Romanian,Romanian,0,G1084
+P0047,USA,USA,English,English,0,G0615
+P0048,USA,USA,English,English,0,G0615
+P0049,USA,USA,English,English,0,G0615
+P0050,USA,USA,English,English,0,G0615
+P0051,USA,USA,English,English,0,G0615
+P0052,USA,USA,English,English,0,G0615
+P0053,USA,USA,English,English,0,G0615
+P0054,USA,USA,English,English,0,G0615
+P0055,USA,USA,English,English,0,G0677
+P0056,USA,USA,English,English,0,G1206
+P0057,USA,USA,English,English,0,G1206
+P0058,USA,USA,English,English,0,G1206
+P0059,USA,USA,English,English,0,G0756
+P0060,USA,USA,English,English,0,G0400
+P0061,USA,USA,English,English,0,G0170
+P0062,USA,USA,English,English,0,G0170
+P0063,USA,USA,English,English,0,G1136
+P0064,USA,USA,English,English,0,G1136
+P0065,USA,USA,English,English,0,G0088
+P0066,USA,USA,English,English,0,G0088
+P0067,USA,USA,English,English,0,G0321
+P0068,USA,USA,English,English,0,G0321
+P0069,USA,USA,English,English,0,G0341
+P0070,USA,USA,English,English,0,G0341
+P0071,USA,USA,English,English,0,G0426
+P0072,USA,USA,English,English,0,G0426
+P0073,USA,USA,English,English,0,G0320
+P0074,USA,USA,English,English,0,G0006
+P0075,USA,USA,English,English,0,G0006
+P0076,USA,USA,English,English,0,G0006
+P0077,USA,USA,English,English,0,G0006
+P0078,USA,USA,English,English,0,G0275
+P0079,USA,USA,English,English,0,G0275
+P0080,USA,USA,English,English,0,G0275
+P0081,USA,USA,English,English,0,G0639
+P0082,USA,USA,English,English,0,G0639
+P0083,USA,USA,English,English,0,G0639
+P0084,Austria,Austria,English,English,0,G0300
+P0085,USA,USA,English,English,0,G0191
+P0086,USA,USA,English,English,0,G0911
+P0087,USA,USA,English,English,0,G0951
+P0088,USA,USA,English,English,0,G1020
+P0089,USA,USA,English,English,0,G1020
+P0090,USA,USA,English,English,0,G0869
+P0091,Sweden,Sweden,English,English,0,G0202
+P0092,USA,USA,English,English,0,G0698
+P0093,Canada,USA,English,English,0,G0024
+P0094,Canada,USA,English,English,0,G0024
+P0095,Canada,USA,English,English,0,G0164
+P0096,USA,USA,English,English,0,G1278
+P0097,USA,USA,English,English,0,G1278
+P0098,USA,USA,English,English,0,G0497
+P0099,USA,USA,English,English,0,G1034
+P0100,USA,USA,English,English,0,G0954
+P0101,Canada,USA,English,English,0,G0981
+P0102,Canada,USA,English,English,0,G0981
+P0103,USA,USA,English,English,0,G1365
+P0104,USA,USA,English,English,0,G1365
+P0105,USA,USA,English,English,0,G0189
+P0106,USA,USA,English,English,0,G1309
+P0107,USA,USA,English,English,0,G1455
+P0108,USA,USA,English,English,0,G0911
+P0109,USA,USA,English,English,0,G1020
+P0110,USA,USA,English,English,0,G1020
+P0111,Germany,USA,German,English,0,G0869
+P0112,USA,USA,English,English,0,G0698
+P0113,England,England,English,English,0,G0277
+P0114,England,England,English,English,0,G0277
+P0115,England,England,English,English,0,G0277
+P0116,USA,USA,English,English,0,G0024
+P0117,USA,USA,English,English,0,G0024
+P0118,Canada,Canada,English,English,0,G0053
+P0119,Canada,Canada,English,English,0,G0420
+P0120,Canada,USA,English,English,0,G0404
+P0121,USA,USA,English,English,0,G0526
+P0122,USA,USA,English,English,0,G0614
+P0123,USA,USA,English,English,0,G0854
+P0124,Vietnam,Vietnam,Vietnamese,Vietnamese,0,G0455
+P0125,USA,Canada,English,English,0,G0053
+P0126,USA,Canada,English,English,0,G0053
+P0127,USA,Canada,English,English,0,G0053
+P0128,USA,Canada,English,English,0,G0053
+P0129,USA,Canada,English,English,0,G0053
+P0130,USA,Canada,English,English,0,G0053
+P0131,USA,USA,English,English,0,G1112
+P0132,USA,USA,English,English,0,G1112
+P0133,USA,USA,English,English,0,G0918
+P0134,USA,USA,English,English,0,G0918
+P0135,USA,USA,English,English,0,G0918
+P0136,USA,USA,English,English,0,G0615
+P0137,USA,USA,English,English,0,G0615
+P0138,USA,USA,English,English,0,G0615
+P0139,USA,USA,English,English,0,G0615
+P0140,USA,USA,English,English,0,G0615
+P0141,USA,USA,English,English,0,G0615
+P0142,USA,USA,English,English,0,G0021
+P0143,USA,USA,English,English,0,G0021
+P0144,USA,USA,English,English,0,G1173
+P0145,USA,USA,English,English,0,G1173
+P0146,USA,USA,English,English,0,G1173
+P0147,USA,USA,English,English,0,G0006
+P0148,USA,USA,English,English,0,G0006
+P0149,Finland,Finland,Finnish,Finnish,0,G0313
+P0150,Finland,Finland,Finnish,Finnish,0,G0313
+P0151,Mexico,Mexico,Spanish,Spanish,0,G1286
+P0152,Vietnam,Vietnam,Vietnamese,Vietnamese,0,G0546
+P0153,Vietnam,Vietnam,Vietnamese,Vietnamese,0,G0783
+P0154,Vietnam,Vietnam,Vietnamese,Vietnamese,0,G0090
+P0155,USA,USA,English,English,0,G0153
+P0156,USA,USA,English,English,0,G0143
+P0157,USA,USA,English,English,0,G0143
+P0158,USA,USA,English,English,0,G0243
+P0159,U.S.A,U.S.A.,English,English,0,G0563
+P0160,U.S.A,U.S.A.,English,English,0,G0563
+P0161,U.S.A,U.S.A.,English,English,0,G0563
+P0162,U.S.A,U.S.A.,English,English,0,G0563
+P0163,U.S.A,U.S.A.,English,English,0,G0563
+P0164,U.S.A,U.S.A.,English,English,0,G0563
+P0165,U.S.A,U.S.A.,English,English,0,G0563
+P0166,U.S.A,U.S.A.,English,English,0,G0563
+P0167,U.S.A,U.S.A.,English,English,0,G0563
+P0168,U.S.A,U.S.A.,English,English,0,G0563
+P0169,U.S.A,U.S.A.,English,English,0,G1440
+P0170,U.S.A,U.S.A.,English,English,0,G1440
+P0171,U.S.A,U.S.A.,English,English,0,G1178
+P0172,U.S.A,U.S.A.,English,English,0,G1178
+P0173,U.S.A,U.S.A.,English,English,0,G1178
+P0174,U.S.A,U.S.A.,English,English,0,G1178
+P0175,U.S.A,U.S.A.,English,English,0,G1178
+P0176,U.S.A,U.S.A.,English,English,0,G1178
+P0177,U.S.A,U.S.A.,English,English,0,G1178
+P0178,U.S.A,U.S.A.,English,English,0,G1178
+P0179,U.S.A,U.S.A.,English,English,0,G1360
+P0180,U.S.A,U.S.A.,English,English,0,G1360
+P0181,U.S.A,U.S.A.,English,English,0,G0083
+P0182,U.S.A,U.S.A.,English,English,0,G0083
+P0183,U.S.A,U.S.A.,English,English,0,G0083
+P0184,U.S.A,U.S.A.,English,English,0,G0083
+P0185,U.S.A,U.S.A.,English,English,0,G0083
+P0186,U.S.A,U.S.A.,English,English,0,G0083
+P0187,U.S.A,U.S.A.,English,English,0,G1093
+P0188,U.S.A,U.S.A.,English,English,0,G1093
+P0189,U.S.A,U.S.A.,English,English,0,G1093
+P0190,U.S.A,U.S.A.,English,English,0,G1093
+P0191,U.S.A,U.S.A.,English,English,0,G1093
+P0192,U.S.A,U.S.A.,English,English,0,G1093
+P0193,U.S.A,U.S.A.,English,English,0,G0451
+P0194,U.S.A,U.S.A.,English,English,0,G0782
+P0195,U.S.A,U.S.A.,English,English,0,G0782
+P0196,U.S.A,U.S.A.,English,English,0,G0432
+P0197,Canada,Canada,English,English,0,G1442
+P0198,Germany,Germany,English,English,0,G0159
+P0199,Spain,Spain,English,English,0,G0823
+P0200,Australia,Australia,English,English,0,G0059
+P0201,UK,UK,English,English,1,G0790
+P0202,Australia,UK,English,English,0,G0891
+P0203,Australia,UK,English,English,0,G0891
+P0204,Australia,UK,English,English,0,G0891
+P0205,U.S.A,U.S.A,English,English,0,G0120
+P0206,U.S.A,U.S.A,English,English,0,G0120
+P0207,Mexico,Mexico,English,English,0,G0384
+P0208,U.S.A,U.S.A,English,English,0,G0702
+P0209,U.S.A,U.S.A,English,English,0,G0702
+P0210,U.S.A,U.S.A,English,English,0,G1396
+P0211,U.S.A,U.S.A,English,English,0,G0469
+P0212,U.S.A,U.S.A,English,English,0,G0469
+P0213,U.S.A,U.S.A,English,English,0,G0469
+P0214,U.S.A,U.S.A,English,English,0,G0879
+P0215,U.S.A,U.S.A,English,English,0,G1131
+P0216,France,France,English,English,0,G0272
+P0217,France,France,English,English,0,G0272
+P0218,France,France,English,English,0,G0272
+P0219,France,France,English,English,0,G0272
+P0220,France,France,English,English,0,G0272
+P0221,U.S.A,U.S.A,English,English,0,G0670
+P0222,U.S.A,U.S.A,English,English,0,G0670
+P0223,U.S.A,U.S.A,English,English,0,G0884
+P0224,U.S.A,U.S.A,English,English,0,G1413
+P0225,Canada,Canada,English,English,0,G0672
+P0226,U.K.,U.K.,English,English,0,G0881
+P0227,U.S.A,U.S.A,English,English,0,G0490
+P0228,U.S.A,U.S.A,English,English,0,G1225
+P0229,U.S.A,U.S.A,English,English,0,G0639
+P0230,U.S.A,U.S.A,English,English,0,G1038
+P0231,U.S.A,U.S.A,English,English,0,G1038
+P0232,Dominican Republic,U.S.A,English,English,0,G0750
+P0233,U.S.A,U.S.A,English,English,0,G0321
+P0234,U.S.A,U.S.A,English,English,0,G0437
+P0235,U.S.A,U.S.A,English,English,1,G0275
+P0236,U.S.A,U.S.A,English,English,0,G1186
+P0237,U.S.A,U.S.A,English,English,0,G1186
+P0238,U.S.A,U.S.A,English,English,0,G1186
+P0239,U.S.A,U.S.A,English,English,0,G1186
+P0240,U.S.A,U.S.A,English,English,0,G0756
+P0241,U.S.A,U.S.A,English,English,0,G1042
+P0242,U.S.A,U.S.A,English,English,0,G1444
+P0243,U.S.A,U.S.A,English,English,0,G0101
+P0244,Canada,U.S.A,English,English,0,G0940
+P0245,Canada,U.S.A,English,English,0,G0940
+P0246,Canada,U.S.A,English,English,0,G0940
+P0247,U.S.A,U.S.A,English,English,0,G1031
+P0248,U.S.A,U.S.A,English,English,0,G1031
+P0249,U.S.A,U.S.A,English,English,0,G1031
+P0250,U.S.A,U.S.A,English,English,0,G0086
+P0251,Canada,Canada,English,English,0,G0164
+P0252,Finland,German,English,English,1,G0165
+P0253,U.S.A,U.S.A,English,English,0,G0919
+P0254,Belgium,Belgium,English,English,0,G1276
+P0255,U.S.A,U.S.A,English,English,0,G0146
+P0256,Australia,Australia,English,English,0,G0206
+P0257,Australia,Australia,English,English,0,G0206
+P0258,Serbia,Serbia,Serbian,English,0,G0567
+P0259,Serbia,Serbia,Serbian,Serbian,0,G0567
+P0260,Serbia,Serbia,Serbian,English,0,G0567
+P0261,Serbia,Serbia,Serbian,Serbian,0,G0567
+P0262,Switzerland,Switzerland,English,English,0,G0708
+P0263,Switzerland,Switzerland,English,English,0,G0708
+P0264,Scotland,Scotland,English,English,0,G0916
+P0265,Scotland,Scotland,English,English,0,G0916
+P0266,Scotland,Scotland,English,English,0,G0916
+P0267,Scotland,Scotland,English,English,0,G0916
+P0268,USA,U.S.A,English,English,0,G0529
+P0269,USA,U.S.A,English,English,0,G0529
+P0270,USA,U.S.A,English,English,0,G0529
+P0271,USA,U.S.A,English,English,0,G0529
+P0272,England,England,English,English,0,G1025
+P0273,New Zealand,New Zealand,English,English,0,G0904
+P0274,New Zealand,New Zealand,English,English,0,G1287
+P0275,Netherlands,Netherlands,English,English,1,G0807
+P0276,Antigua,India,English,English,0,G1324
+P0277,India,India,English,English,0,G1324
+P0278,South Africa,South Africa,English,English,0,G0914
+P0279,South Africa,South Africa,English,English,0,G0912
+P0280,Australia,Australia,English,English,0,G0622
+P0281,Australia,Australia,English,English,0,G0622
+P0282,Australia,Australia,English,English,0,G0480
+P0283,England,England,English,English,0,G1150
+P0284,England,England,English,English,0,G1150
+P0285,England,England,English,English,0,G1044
+P0286,England,England,English,English,0,G1044
+P0287,New Zealand,New Zealand,English,English,0,G0373
+P0288,New Zealand,New Zealand,English,English,0,G0685
+P0289,New Zealand,New Zealand,English,English,0,G0685
+P0290,New Zealand,New Zealand,English,English,0,G0087
+P0291,Zimbabwe,Zimbabwe,English,English,0,G0310
+P0292,USA,USA,English,English,1,G0637
+P0293,Brazil,Brazil,Portuguese,English,0,G0367
+P0294,Brazil,Brazil,Portuguese,English,0,G0367
+P0295,France,France,English,English,0,G1251
+P0296,Germany,Germany,English,English,0,G0049
+P0297,Scotland,Scotland,English,English,0,G0113
+P0298,England,England,English,English,0,G0692
+P0299,England,England,English,English,0,G0692
+P0300,Italy,Italy,Italian,English,0,G0523
+P0301,Italy,Italy,Italian,English,0,G0523
+P0302,Austria,Austria,English,German,0,G0300
+P0303,U.S.A,U.S.A,English,English,0,G0203
+P0304,U.S.A,U.S.A,English,English,0,G0454
+P0305,U.S.A,U.S.A,English,English,0,G0391
+P0306,England,England,English,English,0,G0240
+P0307,Scotland,Scotland,English,English,0,G0472
+P0308,England,England,English,English,0,G0192
+P0309,England,England,English,English,0,G0192
+P0310,Ireland,Ireland,English,English,0,G0780
+P0311,Australia,Australia,English,English,0,G1285
+P0312,New Zealand,New Zealand,English,English,0,G1128
+P0313,France,France,English,French,0,G1125
+P0314,Wales,Wales,English,English,0,G0967
+P0315,Wales,Wales,English,English,0,G0967
+P0316,U.S.A,U.S.A,English,English,0,G0508
+P0317,U.S.A,U.S.A,English,English,0,G0508
+P0318,U.S.A,U.S.A,English,English,0,G0508
+P0319,U.S.A,U.S.A,English,English,0,G0564
+P0320,U.S.A,U.S.A,English,English,0,G0564
+P0321,U.S.A,U.S.A,English,English,0,G0564
+P0322,West Indies,USA,English,English,0,G0307
+P0323,UK,UK,English,English,1,G1351
+P0324,England,England,English,English,1,G0252
+P0325,France,France,French,French,0,G1017
+P0326,U.S.A,U.S.A,English,English,0,G0303
+P0327,Israel,Israel,English,English,0,G1164
+P0328,Netherlands,Netherlands,English,English,0,G0018
+P0329,Netherlands,Netherlands,English,Dutch,0,G0018
+P0330,England,England,English,English,0,G0005
+P0331,England,England,English,English,0,G0005
+P0332,England,England,English,English,0,G0005
+P0333,England,England,English,English,0,G0005
+P0334,England,England,English,English,0,G0005
+P0335,England,England,English,English,1,G0290
+P0336,Ukraine,Ukraine,English,English,0,G0927
+P0337,U.S.A,U.S.A,English,English,0,G0924
+P0338,India,India,English,English,0,G0899
+P0339,England,England,English,English,0,G0424
+P0340,U.S.A,U.S.A,English,English,0,G0006
+P0341,U.S.A,U.S.A,English,English,0,G0006
+P0342,U.S.A,U.S.A,English,English,0,G0006
+P0343,U.S.A,U.S.A,English,English,0,G1230
+P0344,U.S.A,U.S.A,English,English,0,G1020
+P0345,U.S.A,U.S.A,English,English,0,G1020
+P0346,U.S.A,U.S.A,English,English,0,G1020
+P0347,U.S.A,U.S.A,English,English,0,G0691
+P0348,U.S.A,U.S.A,English,English,0,G0691
+P0349,U.S.A,U.S.A,English,English,0,G0345
+P0350,U.S.A,U.S.A,English,English,0,G0345
+P0351,England,England,English,English,0,G1420
+P0352,U.S.A,U.S.A,English,English,0,G0785
+P0353,Denmark,Denmark,English,English,0,G0539
+P0354,Denmark,Denmark,English,English,0,G0207
+P0355,U.S.A,U.S.A,English,English,0,G1391
+P0356,England,England,English,English,0,G1153
+P0357,England,England,English,English,0,G0439
+P0358,England,England,English,English,0,G0439
+P0359,France,France,French,French,0,G0269
+P0360,U.S.A,U.S.A,English,English,0,G0951
+P0361,South Africa,South Africa,English,English,0,G0218
+P0362,South Africa,South Africa,English,English,0,G0218
+P0363,U.S.A,U.S.A,English,English,0,G0376
+P0364,Denmark,Denmark,Danish,English,0,G0742
+P0365,Russia,Russia,English,English,0,G0137
+P0366,Sweden,Sweden,English,English,0,G1416
+P0367,Sweden,Sweden,English,English,0,G1416
+P0368,Canada,Canada,English,English,0,G0394
+P0369,England,England,English,English,0,G0525
+P0370,Belgium,Belgium,English,English,0,G0813
+P0371,Ireland,U.S.A,English,English,0,G0598
+P0372,Bangladesh,Bangladesh,Bengali,English,0,G0213
+P0373,Bangladesh,Bangladesh,Bengali,English,1,G0816
+P0374,Bangladesh,Bangladesh,Bengali,Bengali,0,G1194
+P0375,Bangladesh,Bangladesh,Bengali,Bengali,0,G0136
+P0376,Bangladesh,Bangladesh,Bengali,Bengali,1,G0654
+P0377,Bangladesh,Bangladesh,Bengali,Bengali,0,G0757
+P0378,Bangladesh,Bangladesh,Bengali,Bengali,0,G0757
+P0379,Bangladesh,Bangladesh,Bengali,Bengali,0,G1447
+P0380,Bangladesh,Bangladesh,Bengali,Bengali,0,G0651
+P0381,Bangladesh,Bangladesh,Bengali,Bengali,1,G0651
+P0382,Bangladesh,Bangladesh,Bengali,English,0,G0653
+P0383,Bangladesh,USA,Bengali,Bengali,1,G1328
+P0384,Bangladesh,Canada,Bengali,Bengali,1,G1328
+P0385,Bangladesh,Bangladesh,Bengali,Bengali,0,G0223
+P0386,Bangladesh,Bangladesh,Bengali,Bengali,1,G0223
+P0387,Bangladesh,Bangladesh,Bengali,Bengali,0,G1080
+P0388,Bangladesh,Bangladesh,Bengali,Bengali,1,G1441
+P0389,Bangladesh,Bangladesh,Bengali,Bengali,1,G1080
+P0390,Bangladesh,Bangladesh,Bengali,Bengali,0,G0513
+P0391,Bangladesh,Bangladesh,Bengali,Bengali,0,G1000
+P0392,Bangladesh,Bangladesh,Bengali,Bengali,1,G0161
+P0393,Bangladesh,Bangladesh,Bengali,Bengali,1,G1054
+P0394,Bangladesh,Bangladesh,Bengali,Bengali,0,G1110
+P0395,Bangladesh,Bangladesh,Bengali,Bengali,1,G0883
+P0396,Bangladesh,Bangladesh,Bengali,Bengali,0,G0883
+P0397,Bangladesh,Bangladesh,Bengali,Bengali,1,G0617
+P0398,Bangladesh,Bangladesh,Bengali,Bengali,1,G0599
+P0399,Bangladesh,Bangladesh,Bengali,Bengali,1,G0013
+P0400,Bangladesh,Bangladesh,Bengali,Bengali,0,G1384
+P0401,India (Kolkata),Bangladesh,Bengali,Bengali,0,G0089
+P0402,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0754
+P0403,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0886
+P0404,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G1387
+P0405,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0530
+P0406,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1395
+P0407,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G1290
+P0408,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0889
+P0409,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0415
+P0410,India (Kolkata),India (Kolkata),Bengali,English,0,G0258
+P0411,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0151
+P0412,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G0151
+P0413,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0935
+P0414,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1262
+P0415,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1261
+P0416,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0972
+P0417,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0973
+P0418,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0962
+P0419,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0512
+P0420,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0349
+P0421,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0348
+P0422,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0348
+P0423,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1273
+P0424,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1274
+P0425,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1005
+P0426,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1006
+P0427,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0842
+P0428,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0843
+P0429,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0805
+P0430,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0806
+P0431,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1008
+P0432,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1116
+P0433,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0610
+P0434,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1450
+P0435,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1450
+P0436,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G1218
+P0437,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1218
+P0438,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1219
+P0439,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0355
+P0440,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0356
+P0441,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1141
+P0442,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1180
+P0443,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1180
+P0444,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0512
+P0445,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0648
+P0446,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0649
+P0447,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0649
+P0448,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0464
+P0449,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0464
+P0450,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0465
+P0451,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0746
+P0452,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0747
+P0453,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0295
+P0454,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0295
+P0455,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0296
+P0456,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0511
+P0457,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0511
+P0458,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0512
+P0459,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1002
+P0460,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1001
+P0461,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0728
+P0462,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0727
+P0463,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0727
+P0464,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0075
+P0465,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0076
+P0466,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0903
+P0467,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0902
+P0468,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0902
+P0469,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0232
+P0470,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0232
+P0471,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0233
+P0472,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0233
+P0473,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0215
+P0474,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0215
+P0475,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0216
+P0476,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0329
+P0477,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0491
+P0478,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0491
+P0479,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0532
+P0480,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0533
+P0481,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0533
+P0482,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0446
+P0483,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0447
+P0484,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0338
+P0485,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0337
+P0486,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0343
+P0487,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0344
+P0488,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1263
+P0489,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1263
+P0490,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1264
+P0491,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0168
+P0492,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0167
+P0493,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1070
+P0494,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1071
+P0495,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0403
+P0496,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0402
+P0497,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0402
+P0498,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1386
+P0499,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1249
+P0500,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1234
+P0501,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1372
+P0502,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1371
+P0503,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1371
+P0504,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1400
+P0505,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1401
+P0506,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0134
+P0507,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0135
+P0508,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0138
+P0509,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1190
+P0510,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1189
+P0511,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1121
+P0512,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1122
+P0513,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0713
+P0514,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0714
+P0515,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0484
+P0516,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0484
+P0517,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0485
+P0518,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0163
+P0519,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0162
+P0520,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0073
+P0521,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0641
+P0522,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0641
+P0523,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1135
+P0524,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0441
+P0525,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0441
+P0526,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0946
+P0527,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0947
+P0528,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0947
+P0529,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0461
+P0530,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0826
+P0531,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0825
+P0532,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0304
+P0533,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1453
+P0534,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1124
+P0535,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1124
+P0536,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0422
+P0537,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0422
+P0538,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1165
+P0539,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1165
+P0540,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1214
+P0541,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1214
+P0542,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1213
+P0543,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1213
+P0544,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1268
+P0545,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1385
+P0546,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1385
+P0547,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1385
+P0548,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1212
+P0549,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0917
+P0550,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1259
+P0551,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1259
+P0552,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1221
+P0553,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1221
+P0554,India (Kolkata),India (Kolkata),Bengali,Hindi,0,G1381
+P0555,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0920
+P0556,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0920
+P0557,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0921
+P0558,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1459
+P0559,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0062
+P0560,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0734
+P0561,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0734
+P0562,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0297
+P0563,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0298
+P0564,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0298
+P0565,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0362
+P0566,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0363
+P0567,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0363
+P0568,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0588
+P0569,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0588
+P0570,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0588
+P0571,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0357
+P0572,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0357
+P0573,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0662
+P0574,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0662
+P0575,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0224
+P0576,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1145
+P0577,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1145
+P0578,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1099
+P0579,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0093
+P0580,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0093
+P0581,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0119
+P0582,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0385
+P0583,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0386
+P0584,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0227
+P0585,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0959
+P0586,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0157
+P0587,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0157
+P0588,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0178
+P0589,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0178
+P0590,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0586
+P0591,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1340
+P0592,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1193
+P0593,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0574
+P0594,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0037
+P0595,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G0036
+P0596,India (Kolkata),India (Kolkata),Bengali,Bengali,1,G1419
+P0597,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G1204
+P0598,India (Kolkata),India (Kolkata),Bengali,Bengali,0,G1204
+P0599,India (Kolkata),India (Kolkata),Bengali,English,0,G1204
+P0600,Finland,Finland,,Finnish,0,G0925
+P0601,Finland,Finland,,Finnish,0,G0925
+P0602,Finland,Finland,,Finnish,0,G1407
+P0603,Finland,Finland,,Finnish,0,G1407
+P0604,Finland,Finland,,Finnish,0,G1407
+P0605,Finland,Finland,,Finnish,0,G1407
+P0606,Finland,Finland,,Finnish,0,G1407
+P0607,Finland,Finland,,Finnish,0,G1288
+P0608,Finland,Finland,,Finnish,0,G1288
+P0609,Finland,Finland,,Finnish,0,G0522
+P0610,Finland,Finland,,Finnish,0,G1045
+P0611,Finland,Finland,,Finnish,0,G1252
+P0612,Finland,Finland,,English,0,G0721
+P0613,Finland,Finland,,Finnish,0,G0721
+P0614,Finland,Finland,,Finnish,0,G0331
+P0615,Finland,Finland,,Finnish,0,G0693
+P0616,Finland,Finland,,Finnish,0,G1374
+P0617,Finland,Finland,,English,1,G0165
+P0618,Finland,Finland,,Finnish,0,G0477
+P0619,Finland,Finland,,Finnish,0,G0188
+P0620,Finland,Finland,,Finnish,0,G0188
+P0621,Finland,Finland,,Finnish,0,G1452
+P0622,Finland,Finland,,Finnish,0,G1303
+P0623,Finland,Finland,,Finnish,0,G0313
+P0624,Finland,Finland,,Finnish,0,G0313
+P0625,Finland,Finland,,Finnish,0,G0313
+P0626,Finland,Finland,,Finnish,0,G0313
+P0627,Finland,Finland,,Finnish,0,G0659
+P0628,Finland,Finland,,Finnish,0,G0081
+P0629,Finland,Finland,,Finnish,0,G0081
+P0630,Finland,Finland,,Finnish,0,G1245
+P0631,Finland,Finland,,Finnish,0,G1144
+P0632,Finland,Finland,,Finnish,0,G0874
+P0633,Finland,Finland,,Finnish,0,G1291
+P0634,Finland,Finland,,Finnish,0,G0128
+P0635,Finland,Finland,,Finnish,0,G1014
+P0636,Finland,Finland,,Finnish,0,G0470
+P0637,Finland,Finland,,Finnish,0,G0470
+P0638,Finland,Finland,,Finnish,0,G0470
+P0639,Finland,Finland,,Finnish,0,G0634
+P0640,Finland,Finland,,Finnish,0,G0890
+P0641,Finland,Finland,,Finnish,0,G0890
+P0642,Finland,Finland,,Finnish,0,G1073
+P0643,Finland,Finland,,Finnish,0,G0834
+P0644,Finland,Finland,,Finnish,0,G0592
+P0645,Finland,Finland,,Finnish,0,G1423
+P0646,Finland,Finland,,Finnish,0,G1423
+P0647,Finland,Finland,,Finnish,0,G1253
+P0648,Finland,Finland,,Finnish,0,G0029
+P0649,Finland,Finland,,Finnish,0,G0309
+P0650,Finland,Finland,,Finnish,0,G0801
+P0651,Finland,Finland,,Finnish,0,G0413
+P0652,Finland,Finland,,Finnish,0,G0603
+P0653,Finland,Finland,,Finnish,0,G0832
+P0654,Finland,Finland,,Finnish,0,G0994
+P0655,Finland,Finland,,Finnish,0,G0748
+P0656,Finland,Finland,,Finnish,0,G0082
+P0657,Finland,Finland,,Finnish,0,G0082
+P0658,Finland,Finland,,Finnish,0,G0667
+P0659,Finland,Finland,,Finnish,0,G0667
+P0660,Finland,Finland,,Finnish,0,G1039
+P0661,Finland,Finland,,Finnish,0,G1039
+P0662,Finland,Finland,,Finnish,0,G0882
+P0663,Finland,Finland,,Finnish,0,G1301
+P0664,Finland,Finland,,Finnish,0,G1301
+P0665,Finland,Finland,,Finnish,0,G1345
+P0666,Finland,Finland,,Finnish,0,G0111
+P0667,Finland,Finland,,Finnish,0,G0111
+P0668,Finland,Finland,,Finnish,0,G0737
+P0669,Finland,Finland,,Finnish,0,G0351
+P0670,Finland,Finland,,Finnish,0,G0281
+P0671,Finland,Finland,,Finnish,0,G0281
+P0672,Finland,Finland,,Finnish,0,G1322
+P0673,Finland,Finland,,Finnish,0,G1304
+P0674,Finland,Finland,,Finnish,0,G0452
+P0675,Finland,Finland,,Finnish,0,G1068
+P0676,Finland,Finland,,Finnish,0,G0709
+P0677,Finland,Finland,,Finnish,0,G0568
+P0678,Finland,Finland,,Finnish,1,G0657
+P0679,Finland,Finland,,Finnish,0,G0521
+P0680,Finland,Finland,,Finnish,0,G0998
+P0681,Finland,Finland,,Finnish,0,G0061
+P0682,Finland,Finland,,Finnish,0,G0460
+P0683,Finland,Finland,,Finnish,0,G0126
+P0684,Finland,Finland,,Finnish,0,G0584
+P0685,Finland,Finland,,Finnish,0,G1056
+P0686,Finland,Finland,,Finnish,0,G1224
+P0687,Finland,Finland,,Finnish,0,G1368
+P0688,Finland,Finland,,Finnish,0,G0923
+P0689,Finland,Finland,,Finnish,0,G0926
+P0690,Finland,Finland,,Finnish,0,G0926
+P0691,Finland,Finland,,Finnish,0,G0416
+P0692,Finland,Finland,,Finnish,0,G0632
+P0693,Finland,Finland,,Finnish,0,G1090
+P0694,Finland,Finland,,Finnish,0,G1090
+P0695,Finland,Finland,,Finnish,0,G1090
+P0696,Finland,Finland,,Finnish,0,G1090
+P0697,Finland,Finland,,Finnish,0,G0694
+P0698,Finland,Finland,,Finnish,0,G0273
+P0699,Finland,Finland,,Finnish,0,G0273
+P0700,Finland,Finland,,Finnish,0,G0772
+P0701,Finland,Finland,,Finnish,0,G0772
+P0702,Finland,Finland,,Finnish,0,G0214
+P0703,Finland,Finland,,Finnish,0,G0214
+P0704,Finland,Finland,,Finnish,0,G0214
+P0705,Finland,Finland,,Finnish,0,G0560
+P0706,Finland,Finland,,Finnish,0,G0560
+P0707,Finland,Finland,,Finnish,0,G0675
+P0708,Finland,Finland,,Finnish,0,G1149
+P0709,Finland,Finland,,Finnish,0,G0219
+P0710,Finland,Finland,,Finnish,0,G0219
+P0711,Finland,Finland,,Finnish,0,G0219
+P0712,Finland,Finland,,Finnish,0,G0219
+P0713,Finland,Finland,,Finnish,0,G0435
+P0714,Finland,Finland,,Finnish,0,G0228
+P0715,Finland,Finland,,Finnish,0,G1397
+P0716,Finland,Finland,,English,0,G1397
+P0717,Finland,Finland,,Finnish,0,G1397
+P0718,Finland,Finland,,Finnish,0,G1254
+P0719,Finland,Finland,,Finnish,0,G0815
+P0720,Finland,Finland,,English,0,G0815
+P0721,Finland,Finland,,English,0,G1143
+P0722,Finland,Finland,,Finnish,0,G0733
+P0723,UK,UK,,English,0,G0442
+P0724,UK,UK,,English,0,G0945
+P0725,UK,UK,,English,0,G1240
+P0726,UK,UK,,English,0,G1240
+P0727,UK,UK,,English,0,G0643
+P0728,UK,UK,,English,0,G0643
+P0729,UK,UK,,English,0,G0324
+P0730,UK,UK,,English,1,G1403
+P0731,UK,UK,,English,0,G0072
+P0732,UK,UK,,English,0,G1018
+P0733,UK,UK,,English,0,G1018
+P0734,UK,UK,,English,0,G0220
+P0735,UK,UK,,English,0,G0428
+P0736,UK,UK,,English,0,G0020
+P0737,UK,UK,,English,0,G0350
+P0738,UK,UK,,English,0,G1267
+P0739,UK,UK,,English,0,G1267
+P0740,UK,UK,,English,0,G0254
+P0741,UK,UK,,English,0,G0936
+P0742,UK,UK,,English,0,G0936
+P0743,UK,UK,,English,0,G0975
+P0744,UK,UK,,English,0,G0358
+P0745,UK,UK,,English,0,G1083
+P0746,UK,UK,,English,0,G0791
+P0747,UK,UK,,English,0,G1158
+P0748,UK,UK,,English,0,G0876
+P0749,UK,UK,,English,0,G0283
+P0750,UK,UK,,English,0,G0283
+P0751,UK,UK,,English,0,G0633
+P0752,UK,UK,,English,0,G0012
+P0753,UK,UK,,English,0,G0271
+P0754,UK,UK,,English,0,G0250
+P0755,UK,UK,,English,0,G0358
+P0756,UK,UK,,English,0,G0066
+P0757,UK,UK,,English,0,G0066
+P0758,UK,UK,,English,0,G0066
+P0759,UK,UK,,English,0,G0066
+P0760,UK,UK,,English,0,G0293
+P0761,UK,UK,,English,0,G0070
+P0762,UK,UK,,English,0,G1227
+P0763,UK,UK,,English,0,G1227
+P0764,UK,UK,,English,0,G1227
+P0765,UK,UK,,English,0,G1227
+P0766,UK,UK,,English,0,G1075
+P0767,UK,UK,,English,0,G0569
+P0768,UK,UK,,English,0,G0569
+P0769,UK,UK,,Spanish,0,G0635
+P0770,UK,UK,,English,0,G0635
+P0771,UK,UK,,English,0,G0979
+P0772,UK,UK,,English,0,G1323
+P0773,UK,UK,,English,0,G0495
+P0774,UK,UK,,English,0,G0495
+P0775,UK,UK,,English,0,G1209
+P0776,UK,UK,,English,0,G0098
+P0777,UK,UK,,English,0,G0180
+P0778,UK,UK,,English,0,G0977
+P0779,UK,UK,,English,0,G0340
+P0780,UK,UK,,English,1,G0867
+P0781,UK,UK,,English,0,G1448
+P0782,UK,UK,,English,0,G1448
+P0783,UK,UK,,English,0,G0393
+P0784,UK,UK,,English,0,G0762
+P0785,UK,UK,,English,0,G0371
+P0786,UK,UK,,English,0,G1018
+P0787,UK,UK,,English,0,G1226
+P0788,UK,UK,,English,0,G0517
+P0789,UK,UK,,English,0,G0517
+P0790,UK,UK,,English,0,G0517
+P0791,UK,UK,,English,0,G0517
+P0792,UK,UK,,English,0,G1152
+P0793,UK,UK,,English,0,G0986
+P0794,UK,UK,,English,0,G1083
+P0795,UK,UK,,English,0,G1404
+P0796,UK,UK,,English,0,G0261
+P0797,UK,UK,,English,0,G0736
+P0798,UK,UK,,English,0,G0035
+P0799,UK,UK,,English,0,G0027
+P0800,UK,UK,,English,0,G0799
+P0801,UK,UK,,English,0,G0212
+P0802,UK,UK,,English,0,G0863
+P0803,Nepal,Nepal,English,English,0,G0294
+P0804,Nepal,Nepal,English,Nepali,0,G0294
+P0805,Nepal,Nepal,English,Nepali,0,G0294
+P0806,Nepal,Nepal,Nepali,English,0,G0937
+P0807,Nepal,Nepal,Nepali,Nepali,0,G0094
+P0808,Nepal,Nepal,Nepali,Nepali,0,G0094
+P0809,Nepal,Nepal,Nepali,Nepali,0,G0094
+P0810,Nepal,Nepal,Nepali,Nepali,0,G0094
+P0811,Nepal,Nepal,Nepali,Nepali,0,G1295
+P0812,Nepal,Nepal,Nepali,Nepali,0,G0001
+P0813,Nepal,Nepal,Nepali,Nepali,0,G0001
+P0814,Nepal,Nepal,English,Nepali,0,G0582
+P0815,Nepal,Nepal,English,Nepali,0,G0582
+P0816,Nepal,Nepal,Nepali,Nepali,0,G0582
+P0817,Nepal,Nepal,Nepali,English,0,G0582
+P0818,Nepal,Nepal,Nepali,Nepali,0,G0866
+P0819,Nepal,Nepal,Nepali,Nepali,0,G1433
+P0820,Nepal,Nepal,Nepali,Nepali,0,G1433
+P0821,Nepal,Nepal,Nepali,Nepali,0,G1250
+P0822,Nepal,Nepal,Nepali,Nepali,0,G0023
+P0823,Nepal,Nepal,Nepali,Nepali,0,G0383
+P0824,Nepal,Nepal,Nepali,Nepali,0,G0383
+P0825,India,Nepal,Nepali,Nepali,0,G1192
+P0826,Nepal,Nepal,Nepali,Nepali,0,G1192
+P0827,Nepal,Nepal,Nepali,Nepali,0,G0060
+P0828,Nepal,Nepal,Nepali,Nepali,0,G0060
+P0829,Nepal,Nepal,Nepali,Nepali,0,G0060
+P0830,Nepal,Nepal,Nepali,Nepali,0,G0060
+P0831,Nepal,Nepal,Nepali,Nepali,0,G0288
+P0832,Nepal,Nepal,Nepali,Nepali,1,G0985
+P0833,Nepal,Nepal,Nepali,Nepali,0,G0425
+P0834,Nepal,Nepal,Nepali,Nepali,0,G0425
+P0835,Nepal,Nepal,English,English,0,G1059
+P0836,Nepal,Nepal,English,English,0,G1059
+P0837,Nepal,Nepal,English,English,0,G1059
+P0838,Nepal,Nepal,Nepali,Nepali,0,G1409
+P0839,Nepal,Nepal,Nepali,Nepali,0,G1355
+P0840,Nepal,Nepal,Nepali,Nepali,0,G1355
+P0841,Nepal,Nepal,Nepali,Nepali,0,G0406
+P0842,Nepal,Nepal,Nepali,Nepali,1,G0406
+P0843,Nepal,Nepal,Nepali,Nepali,0,G0010
+P0844,Nepal,Nepal,Nepali,Nepali,1,G0010
+P0845,Nepal,Nepal,Nepali/English,Nepali,0,G0835
+P0846,Nepal,Nepal,Nepali/English,Nepali,0,G1119
+P0847,Nepal,Nepal,Nepali,Nepali,0,G1119
+P0848,Nepal,Nepal,Nepali/English,Nepali/English,1,G0389
+P0849,Nepal,Nepal,Nepali/English,Nepali,0,G0408
+P0850,Nepal,Nepal,Nepali/English,Nepali,0,G0841
+P0851,Nepal,Nepal,Nepali,Nepali,0,G1335
+P0852,Nepal,Nepal,Nepali,Nepali,0,G1201
+P0853,Nepal,Nepal,Nepali/English,Nepali,0,G0928
+P0854,Nepal,Nepal,Nepali/English,Nepali,0,G0794
+P0855,Nepal,Nepal,Nepali/English,Nepali/English,0,G0794
+P0856,Nepal,Nepal,Nepali/English,English,0,G0794
+P0857,Nepal,Nepal,Nepali/English,Nepali/English,0,G0242
+P0858,Nepal,Nepal,Nepali/English,Nepali/English,0,G0242
+P0859,Nepal,Nepal,Nepali/English,Nepali/English,0,G1222
+P0860,Nepal,Nepal,Nepali/English,Nepali/English,0,G1222
+P0861,Nepal,Nepal,Nepali,Nepali/English,0,G1382
+P0862,Nepal,Nepal,Nepali,Nepali/English,0,G0149
+P0863,Nepal,Nepal,Nepali,English,0,G0377
+P0864,Nepal,Nepal,Nepali/English,Nepali/English,1,G0865
+P0865,Nepal,Nepal,Nepali/English,Nepali/English,0,G1281
+P0866,Nepal,Nepal,Nepali/English,Nepali/English,0,G0510
+P0867,Nepal,Nepal,Nepali,Nepali/English,0,G0616
+P0868,Nepal,Nepal,Nepali,Nepali/English,0,G0616
+P0869,Nepal,Nepal,Nepali,Nepali/English,0,G0604
+P0870,Nepal,Nepal,Nepali/English,Nepali/English,0,G0604
+P0871,Nepal,Nepal,Nepali/English,Nepali/English,0,G0102
+P0872,Nepal,Nepal,Nepali,Nepali/English,0,G0102
+P0873,Nepal,Nepal,Nepali,Nepali/English,0,G0784
+P0874,Nepal,Nepal,Nepali/English,Nepali/English,1,G0423
+P0875,Nepal,Nepal,Nepali/English,Nepali/English,0,G0423
+P0876,Nepal,Nepal,Nepali,Nepali/English,0,G0109
+P0877,Nepal,Nepal,Nepali,Nepali/English,0,G0142
+P0878,Nepal,Nepal,Nepali,Nepali/English,0,G1229
+P0879,Nepal,Nepal,Nepali,Nepali/English,0,G0375
+P0880,Nepal,Nepal,Nepali/English,Nepali/English,0,G0237
+P0881,Nepal,Nepal,Nepali/English,Nepali/English,1,G1398
+P0882,Nepal,Nepal,Nepali/English,Nepali/English,0,G0858
+P0883,Nepal,Nepal,Nepali/English,Nepali/English,0,G0097
+P0884,Nepal,Nepal,Nepali/English,Nepali/English,0,G0395
+P0885,Nepal,Nepal,Nepali/English,Nepali/English,0,G0697
+P0886,Nepal,Nepal,Nepali/English,Nepali/English,0,G0004
+P0887,Nepal,Nepal,Nepali/English,Nepali/English,0,G1352
+P0888,Nepal,Nepal,Nepali/English,Nepali/English,0,G1352
+P0889,Nepal,Nepal,Nepali/English,Nepali/English,1,G0222
+P0890,Nepal,Nepal,Nepali/English,Nepali/English,0,G0397
+P0891,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0892,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0893,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0894,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0895,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0896,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0897,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0898,Nepal,Nepal,Nepali/English,Nepali/English,0,G0248
+P0899,Nepal,Nepal,Nepali/English,Nepali/English,0,G0949
+P0900,Nepal,Nepal,Nepali/English,English,0,G0949
+P0901,Nepal,Nepal,Nepali/English,Nepali/English,0,G1336
+P0902,Nepal,Nepal,Nepali/English,Nepali/English,0,G1336
+P0903,Nepal,Nepal,Nepali/English,Nepali/English,0,G0758
+P0904,Nepal,Nepal,Bhojpuri,Nepali/English,0,G0319
+P0905,Nepal,Nepal,Bhojpuri,Nepali/English,0,G0319
+P0906,Nepal,Nepal,Nepali,Nepali/English,0,G0629
+P0907,India,India,Hindi,Hindi/English,0,G0893
+P0908,Nepal,Nepal,Nepali,Nepali,0,G0444
+P0909,Nepal,Nepal,Nepali,Nepali,0,G0444
+P0910,Nepal,Nepal,Nepali,Nepali,1,G0579
+P0911,Nepal,Nepal,Nepali,Nepali,1,G0579
+P0912,Nepal,Nepal,Nepali,Nepali,1,G0579
+P0913,Nepal,Nepal,Nepali,Nepali,1,G0579
+P0914,Nepal,Nepal,Nepali,Nepali,1,G0566
+P0915,Nepal,Nepal,Nepali,Nepali,0,G1283
+P0916,Nepal,Nepal,Nepali,Nepali/English,0,G0471
+P0917,Nepal,Nepal,Nepali/English,Nepali,0,G0928
+P0918,Nepal,Nepal,Nepali,Nepali,1,G0496
+P0919,Nepal,Nepal,Nepali,Nepali,0,G0496
+P0920,Nepal,Nepal,Nepali,Nepali/English,0,G0370
+P0921,Nepal,Nepal,Nepali,Nepali/English,0,G0370
+P0922,Nepal,Nepal,Nepali,Nepali/English,0,G0370
+P0923,Nepal,Nepal,Nepali,Nepali,1,G0960
+P0924,Nepal,Nepal,Nepali,Nepali,1,G0960
+P0925,Nepal,Nepal,Nepali,Nepali,1,G0960
+P0926,Nepal,Nepal,Nepali,Nepali,1,G0960
+P0927,Nepal,Nepal,Nepali,Nepali,1,G0798
+P0928,Nepal,Nepal,Nepali,Nepali,1,G0707
+P0929,Nepal,Nepal,Nepali,Nepali,1,G0536
+P0930,Nepal,Nepal,Nepali,Nepali,0,G0549
+P0931,Nepal,Nepal,Nepali,Nepali,0,G0257
+P0932,Nepal,Nepal,Nepali,Nepali,0,G1069
+P0933,Nepal,Nepal,Nepali,Nepali,0,G0171
+P0934,Nepal,Nepal,Nepali,Nepali,0,G0479
+P0935,Nepal,Nepal,Nepali,Nepali,1,G1421
+P0936,Nepal,Nepal,Nepali,Nepali,1,G1027
+P0937,Nepal,Nepal,Nepali,Nepali,1,G1027
+P0938,Nepal,Nepal,Nepali,Nepali,1,G1027
+P0939,Nepal,Nepal,Nepali,Nepali,1,G1027
+P0940,Nepal,Nepal,Nepali,Nepali,0,G1308
+P0941,Nepal,Nepal,Nepali,Nepali,0,G1308
+P0942,Nepal,Nepal,Nepali,Nepali,1,G1134
+P0943,Nepal,Nepal,Nepali,Nepali,1,G1134
+P0944,Nepal,Nepal,Nepali,Nepali,0,G1169
+P0945,Nepal,Nepal,Nepali,Nepali,0,G0193
+P0946,Nepal,Nepal,Nepali,Nepali/English,0,G0839
+P0947,Nepal,Nepal,Nepali,Nepali/English,0,G0955
+P0948,Nepal,Nepal,Nepali,Nepali/English,0,G0955
+P0949,Nepal,Nepal,Nepali,Nepali,1,G1061
+P0950,Nepal,Nepal,Nepali,Nepali,0,G1171
+P0951,Nepal,Nepal,Nepali,Nepali,0,G1050
+P0952,Nepal,Nepal,Nepali,Nepali,0,G0359
+P0953,Nepal,Nepal,Nepali,Nepali,0,G0898
+P0954,Nepal,Nepal,Nepali,Nepali,1,G0898
+P0955,Nepal,Nepal,Nepali,Nepali,1,G0898
+P0956,Nepal,Nepal,Nepali,Nepali,0,G0613
+P0957,Nepal,Nepal,Nepali,Nepali,1,G0613
+P0958,Nepal,Nepal,Nepali,Nepali,1,G0613
+P0959,Nepal,Nepal,Nepali,Nepali,0,G0016
+P0960,Nepal,Nepal,Nepali,Nepali,0,G1111
+P0961,Nepal,Nepal,Nepali,Nepali,0,G0656
+P0962,Nepal,Nepal,Nepali,Nepali,0,G0317
+P0963,Nepal,Nepal,Nepali,Nepali,0,G0080
+P0964,Nepal,Nepal,Nepali,Nepali,1,G0080
+P0965,Nepal,Nepal,Nepali,Nepali,0,G0080
+P0966,Nepal,Nepal,Nepali,Nepali,0,G0080
+P0967,Nepal,Nepal,Nepali,Nepali,0,G0624
+P0968,Nepal,Nepal,Nepali,Nepali/English,0,G1101
+P0969,Nepal,Nepal,Nepali,Nepali,1,G0741
+P0970,Nepal,Nepal,Nepali,Nepali,0,G0019
+P0971,Nepal,Nepal,Nepali,Nepali,0,G0019
+P0972,Nepal,Nepal,Nepali,Nepali,1,G0114
+P0973,Nepal,Nepal,Nepali,Nepali,1,G0114
+P0974,Nepal,Nepal,Nepali,Nepali,1,G0114
+P0975,Nepal,Nepal,Nepali,Nepali,0,G0346
+P0976,Nepal,Nepal,Nepali,Nepali,0,G0346
+P0977,Nepal,Nepal,Nepali,Nepali,0,G1063
+P0978,Nepal,Nepal,Nepali,Nepali,0,G1063
+P0979,Bhutan,Bhutan,Nepali/English,Nepali,1,G1317
+P0980,Bhutan,Bhutan,Nepali/English,Nepali,1,G1317
+P0981,Nepal,Nepal,Nepali,Nepali,1,G1432
+P0982,Nepal,Nepal,Nepali,Nepali,1,G0488
+P0983,Nepal,Nepal,Nepali,Nepali,1,G1318
+P0984,Nepal,Nepal,Nepali,Nepali,1,G1297
+P0985,Nepal,Nepal,Nepali,Nepali,1,G0507
+P0986,Nepal,Nepal,Nepali,Nepali,1,G0044
+P0987,Nepal,Nepal,Nepali,Nepali,1,G0690
+P0988,Nepal,Nepal,Nepali,Nepali,1,G1266
+P0989,Nepal,Nepal,Nepali,Nepali,1,G0501
+P0990,Nepal,Nepal,Nepali,Nepali,1,G0978
+P0991,Nepal,Nepal,Nepali,Nepali,1,G0682
+P0992,Nepal,Nepal,Nepali,Nepali,1,G0579
+P0993,Nepal,Nepal,Nepali,Nepali,1,G0723
+P0994,Nepal,Nepal,Nepali,Nepali,1,G1043
+P0995,Nepal,Nepal,Nepali,Nepali,1,G1375
+P0996,Nepal,Nepal,Nepali,Nepali,1,G0796
+P0997,Nepal,Nepal,Nepali,Nepali,1,G0279
+P0998,Nepal,Nepal,Nepali,Nepali,1,G0411
+P0999,Nepal,Nepal,Nepali,Nepali,1,G1394
+P1000,Nepal,Nepal,Hindi,Nepali,1,G0752
+P1001,Nepal,Nepal,Nepali,Nepali,1,G1064
+P1002,Nepal,Nepal,Nepali,Nepali,1,G0429
+P1003,Nepal,Nepal,Nepali,Nepali,1,G0436
+P1004,Nepal,Nepal,Nepali,Nepali,1,G0399
+P1005,Nepal,Nepal,Nepali,Nepali,1,G1327
+P1006,Nepal,Nepal,Nepali,Nepali,1,G0266
+P1007,Nepal,Nepal,Nepali,Nepali,1,G0548
+P1008,Nepal,Nepal,Nepali,Nepali,1,G0705
+P1009,Nepal,Nepal,Nepali,Nepali,1,G1243
+P1010,Nepal,Nepal,Nepali,Nepali,1,G0841
+P1011,Nepal,Nepal,Nepali,Nepali,1,G0152
+P1012,Nepal,Nepal,Nepali,Nepali,1,G0739
+P1013,Nepal,Nepal,Nepali,Nepali,1,G1449
+P1014,Nepal,Nepal,Nepali,Nepali,1,G0573
+P1015,Nepal,Nepal,Nepali,Nepali,1,G0414
+P1016,Nepal,Nepal,Nepali,Nepali,1,G0041
+P1017,Nepal,Nepal,Nepali,Nepali,1,G0336
+P1018,Nepal,Nepal,Nepali,Nepali,1,G0301
+P1019,Nepal,Nepal,Nepali,Nepali,1,G1052
+P1020,Nepal,Nepal,Nepali,Nepali,1,G0851
+P1021,Nepal,Nepal,Nepali,Nepali,1,G0669
+P1022,Nepal,Nepal,Nepali,Nepali,0,G0658
+P1023,Nepal,Nepal,Nepali,Nepali,1,G0836
+P1024,Nepal,Nepal,Nepali,Nepali,1,G0312
+P1025,Russia,Russia,Russian,Russian,0,G1244
+P1026,Russia,Russia,Russian,Russian,0,G1244
+P1027,Russia,Russia,Russian,Russian,0,G1244
+P1028,Russia,Russia,Russian,Russian,0,G1244
+P1029,Russia,Russia,Russian,Russian,0,G1244
+P1030,Russia,Russia,Russian,Russian,0,G1244
+P1031,Russia,Russia,Russian,Russian,0,G0379
+P1032,Russia,Russia,Russian,Russian,0,G0379
+P1033,Russia,Russia,Russian,Russian,0,G0379
+P1034,Russia,Russia,Russian,Russian,0,G0379
+P1035,Russia,Russia,Russian,Russian,0,G0379
+P1036,Russia,Russia,Russian,Russian,0,G0379
+P1037,Russia,Russia,Russian,Russian,0,G0379
+P1038,Russia,Russia,Russian,Russian,0,G0379
+P1039,Russia,Russia,Russian,Russian,0,G0379
+P1040,Russia,Russia,Russian,Russian,0,G0379
+P1041,Russia,Russia,Russian,Russian,0,G0379
+P1042,Russia,Russia,Russian,Russian,0,G0379
+P1043,Russia,Russia,Russian,Russian,0,G0379
+P1044,Russia,Russia,Russian,Russian,0,G0379
+P1045,Russia,Russia,Russian,Russian,0,G0379
+P1046,Russia,Russia,Russian,Russian,0,G0379
+P1047,Russia,Russia,Russian,Russian,0,G0379
+P1048,Russia,Russia,Russian,Russian,0,G0379
+P1049,Russia,Russia,Russian,Russian,0,G0379
+P1050,Russia,Russia,Russian,Russian,0,G0379
+P1051,Russia,Russia,Russian,Russian,0,G0379
+P1052,Russia,Russia,Russian,Russian,0,G0379
+P1053,Russia,Russia,Russian,Russian,0,G0379
+P1054,Russia,Russia,Russian,Russian,0,G0379
+P1055,Russia,Russia,Russian,Russian,0,G0379
+P1056,Russia,Russia,Russian,Russian,0,G0379
+P1057,Russia,Russia,Russian,Russian,0,G0379
+P1058,Russia,Russia,Russian,Russian,0,G0379
+P1059,Russia,Russia,Russian,Russian,0,G0379
+P1060,Russia,Russia,Russian,Russian,0,G0379
+P1061,Russia,Russia,Russian,Russian,0,G0379
+P1062,Russia,Russia,Russian,Russian,0,G0379
+P1063,Russia,Russia,Russian,Russian,0,G0379
+P1064,Russia,Russia,Russian,Russian,0,G0379
+P1065,Russia,Russia,Russian,Russian,0,G0379
+P1066,Russia,Russia,Russian,Russian,0,G0379
+P1067,Russia,Russia,Russian,Russian,0,G0379
+P1068,Russia,Russia,Russian,Russian,0,G0379
+P1069,Russia,Russia,Russian,Russian,0,G0379
+P1070,Russia,Russia,Russian,Russian,0,G0379
+P1071,Russia,Russia,Russian,Russian,0,G0379
+P1072,Russia,Russia,Russian,Russian,0,G0379
+P1073,Russia,Russia,Russian,Russian,0,G0379
+P1074,Russia,Russia,Russian,Russian,0,G0379
+P1075,Russia,Russia,Russian,Russian,0,G0379
+P1076,Russia,Russia,Russian,Russian,0,G0379
+P1077,Russia,Russia,Russian,Russian,0,G0379
+P1078,Russia,Russia,Russian,Russian,0,G0379
+P1079,Russia,Russia,Russian,Russian,0,G0379
+P1080,Russia,Russia,Russian,Russian,0,G0379
+P1081,Russia,Russia,Russian,Russian,0,G0379
+P1082,Russia,Russia,Russian,Russian,0,G0379
+P1083,Russia,Russia,Russian,Russian,0,G0379
+P1084,Russia,Russia,Russian,Russian,0,G0379
+P1085,Russia,Russia,Russian,Russian,0,G0379
+P1086,Russia,Russia,Russian,Russian,0,G0379
+P1087,Russia,Russia,Russian,Russian,0,G0379
+P1088,Russia,Russia,Russian,Russian,0,G0379
+P1089,Russia,Russia,Russian,Russian,0,G0379
+P1090,Russia,Russia,Russian,Russian,0,G0379
+P1091,Russia,Russia,Russian,Russian,0,G0379
+P1092,Russia,Russia,Russian,Russian,0,G0379
+P1093,Russia,Russia,Russian,Russian,0,G0379
+P1094,Russia,Russia,Russian,Russian,0,G0379
+P1095,Russia,Russia,Russian,Russian,0,G0379
+P1096,Russia,Russia,Russian,Russian,0,G0379
+P1097,Russia,Russia,Russian,Russian,0,G0379
+P1098,Russia,Russia,Russian,Russian,0,G0379
+P1099,Russia,Russia,Russian,Russian,0,G0379
+P1100,Russia,Russia,Russian,Russian,0,G0379
+P1101,Russia,Russia,Russian,Russian,0,G0379
+P1102,Russia,Russia,Russian,Russian,0,G0379
+P1103,Russia,Russia,Russian,Russian,0,G0139
+P1104,Russia,Russia,Russian,Russian,0,G0139
+P1105,Russia,Russia,Russian,Russian,0,G0139
+P1106,Russia,Russia,Russian,Russian,0,G0139
+P1107,Russia,Russia,Russian,Russian,0,G0139
+P1108,Russia,Russia,Russian,Russian,0,G0139
+P1109,Russia,Russia,Russian,Russian,0,G0686
+P1110,Russia,Russia,Russian,Russian,0,G1426
+P1111,Russia,Russia,Russian,Russian,0,G0915
+P1112,Russia,Russia,Russian,Russian,0,G0915
+P1113,Russia,Russia,Russian,Russian,0,G0915
+P1114,Russia,Russia,Russian,Russian,0,G0139
+P1115,Russia,Russia,Russian,Russian,0,G0139
+P1116,Ukraine,Ukraine,Ukraina,Ukraina,0,G1091
+P1117,Russia,Russia,Russian,Russian,0,G1046
+P1118,Russia,Russia,Russian,Russian,0,G1046
+P1119,Russia,Russia,Russian,Russian,0,G1046
+P1120,Russia,Russia,Russian,Russian,0,G1046
+P1121,Russia,Russia,Russian,Russian,0,G0379
+P1122,Russia,Russia,Russian,Russian,0,G0379
+P1123,Russia,Russia,Russian,Russian,0,G0379
+P1124,Russia,Russia,Russian,Russian,0,G0379
+P1125,Russia,Russia,Russian,Russian,0,G0379
+P1126,Russia,Russia,Russian,Russian,0,G0379
+P1127,Russia,Russia,Russian,Russian,0,G0379
+P1128,Russia,Russia,Russian,Russian,0,G0379
+P1129,Russia,Russia,Russian,Russian,0,G0379
+P1130,Russia,Russia,Russian,Russian,0,G0379
+P1131,Russia,Russia,Russian,Russian,0,G0379
+P1132,Russia,Russia,Russian,Russian,0,G0379
+P1133,Russia,Russia,Russian,Russian,0,G0379
+P1134,Russia,Russia,Russian,Russian,0,G0379
+P1135,Russia,Russia,Russian,Russian,1,G0379
+P1136,Russia,Russia,Russian,Russian,0,G0379
+P1137,Russia,Russia,Russian,Russian,0,G0379
+P1138,Russia,Russia,Russian,Russian,0,G0379
+P1139,Russia,Russia,Russian,Russian,0,G0379
+P1140,Russia,Russia,Russian,Russian,0,G0379
+P1141,Russia,Russia,Russian,Russian,0,G0379
+P1142,Russia,Russia,Russian,Russian,0,G0379
+P1143,Russia,Russia,Russian,Russian,0,G0379
+P1144,Russia,Russia,Russian,Russian,0,G0379
+P1145,Russia,Russia,Russian,Russian,0,G0379
+P1146,Russia,Russia,Russian,Russian,0,G0379
+P1147,Russia,Russia,Russian,Russian,0,G0379
+P1148,Russia,Russia,Russian,Russian,0,G0379
+P1149,Russia,Russia,Russian,Russian,0,G0379
+P1150,Russia,Russia,Russian,Russian,0,G0379
+P1151,Russia,Russia,Russian,Russian,0,G0379
+P1152,Russia,Russia,Russian,Russian,0,G0379
+P1153,Russia,Russia,Russian,Russian,0,G0379
+P1154,Russia,Russia,Russian,Russian,0,G0379
+P1155,Russia,Russia,Russian,Russian,0,G0379
+P1156,Russia,Russia,Russian,Russian,1,G0379
+P1157,Russia,Russia,Russian,Russian,0,G0379
+P1158,Russia,Russia,Russian,Russian,0,G0379
+P1159,Russia,Russia,Russian,Russian,0,G0379
+P1160,Russia,Russia,Russian,Russian,0,G0379
+P1161,Russia,Russia,Russian,Russian,0,G0379
+P1162,Russia,Russia,Russian,Russian,0,G0379
+P1163,Russia,Russia,Russian,Russian,0,G0379
+P1164,Russia,Russia,Russian,Russian,0,G0379
+P1165,Russia,Russia,Russian,Russian,0,G0379
+P1166,Russia,Russia,Russian,Russian,0,G0379
+P1167,Russia,Russia,Russian,Russian,0,G0379
+P1168,Russia,Russia,Russian,Russian,0,G0379
+P1169,Russia,Russia,Russian,Russian,0,G0379
+P1170,Russia,Russia,Russian,Russian,0,G0744
+P1171,Russia,Russia,Russian,Russian,0,G0744
+P1172,Russia,Russia,Russian,Russian,0,G0744
+P1173,Russia,Russia,Russian,Russian,0,G0744
+P1174,Russia,Russia,Russian,Russian,0,G0744
+P1175,Russia,Russia,Russian,Russian,0,G0744
+P1176,Russia,Russia,Russian,Russian,0,G0744
+P1177,Russia,Russia,Russian,Russian,0,G0744
+P1178,Russia,Russia,Russian,Russian,0,G0744
+P1179,Russia,Russia,Russian,Russian,0,G0744
+P1180,Russia,Russia,Russian,Russian,0,G0744
+P1181,Russia,Russia,Russian,Russian,0,G0744
+P1182,Russia,Russia,Russian,Russian,0,G0744
+P1183,Russia,Russia,Russian,Russian,0,G0744
+P1184,Russia,Russia,Russian,Russian,0,G0744
+P1185,Russia,Russia,Russian,Russian,0,G0744
+P1186,Russia,Russia,Russian,Russian,0,G0744
+P1187,Russia,Russia,Russian,Russian,0,G0744
+P1188,Russia,Russia,Russian,Russian,0,G0744
+P1189,Russia,Russia,Russian,Russian,0,G0744
+P1190,Ukraine,Ukraine,Ukraina,Ukraina,0,G1091
+P1191,Ukraine,Ukraine,Ukraina,Ukraina,0,G1091
+P1192,Ukraine,Ukraine,Ukraina,Ukraina,0,G1091
+P1193,Ukraine,Ukraine,Ukraina,Ukraina,0,G1091
+P1194,Ukraine,Ukraine,Ukraina,Ukraina,0,G0052
+P1195,Ukraine,Ukraine,Ukraina,Ukraina,0,G0052
+P1196,Ukraine,Ukraine,Ukraina,Ukraina,0,G0052
+P1197,Ukraine,Ukraine,Ukraina,Ukraina,0,G0052
+P1198,Ukraine,Ukraine,Ukraina,Ukraina,0,G0052
+P1199,Ukraine,Ukraine,Ukraina,Ukraina,0,G0052
+P1200,Russia,Russia,Russian,Russian,0,G0915
+P1201,Russia,Russia,Russian,Russian,0,G0915
+P1202,Russia,Russia,Russian,Russian,0,G0915
+P1203,Russia,Russia,Russian,Russian,0,G0915
+P1204,Russia,Russia,Russian,Russian,0,G0915
+P1205,Russia,Russia,Russian,Russian,0,G0915
+P1206,Russia,Russia,Russian,Russian,0,G0915
+P1207,Russia,Russia,Russian,Russian,0,G0915
+P1208,Russia,Russia,Russian,Russian,0,G0915
+P1209,Russia,Russia,Russian,Russian,0,G0730
+P1210,Ukraine,Ukraine,Ukraina,Ukraina,0,G1159
+P1211,Russia,Russia,Russian,Russian,0,G0730
+P1212,Russia,Russia,Russian,Russian,0,G1123
+P1213,Russia,Russia,Russian,Russian,0,G1123
+P1214,Russia,Russia,Russian,Russian,0,G1123
+P1215,Russia,Russia,Russian,Russian,0,G1123
+P1216,Russia,Russia,Russian,Russian,0,G1123
+P1217,Russia,Ukraine,Russian,Russian,0,G1123
+P1218,Russia,Russia,Russian,Russian,0,G0730
+P1219,Russia,Russia,Russian,Russian,0,G1123
+P1220,Russia,Russia,Russian,Russian,0,G1123
+P1221,Russia,Russia,Russian,Russian,0,G1123
+P1222,Russia,Ukraine,Russian,Russian,0,G1123
+P1223,Russia,Russia,Russian,Russian,0,G1123
+P1224,Russia,Russia,Russian,Russian,0,G1123
+P1225,Russia,Russia,Russian,Russian,0,G1123
+P1226,Russia,Ukraine,Russian,Russian,0,G1123
+P1227,Russia,Russia,Russian,Russian,0,G1123
+P1228,Russia,Russia,Russian,Russian,0,G1123
+P1229,Russia,Russia,Russian,Russian,0,G1123
+P1230,Russia,Ukraine,Russian,Russian,0,G1123
+P1231,Russia,Russia,Russian,Russian,0,G1123
+P1232,Russia,Russia,Russian,Russian,0,G1123
+P1233,Russia,Russia,Russian,Russian,0,G1123
+P1234,Russia,Russia,Russian,Russian,0,G1123
+P1235,Russia,Russia,Russian,Russian,0,G1123
+P1236,Russia,Russia,Russian,Russian,0,G1123
+P1237,Russia,Russia,Russian,Russian,0,G1123
+P1238,Russia,Russia,Russian,Russian,0,G1123
+P1239,Russia,Russia,Russian,Russian,0,G1123
+P1240,Russia,Russia,Russian,Russian,0,G1123
+P1241,Ukraine,Russia,Russian,Russian,0,G1123
+P1242,Ukraine,Russia,Russian,Russian,0,G1123
+P1243,Ukraine,Russia,Russian,Russian,0,G1123
+P1244,Ukraine,Russia,Russian,Russian,0,G1123
+P1245,Ukraine,Russia,Russian,Russian,0,G1123
+P1246,India,India,Hindi,Hindi,1,G1231
+P1247,India,India,Telugu,Telugu,0,G0121
+P1248,India,India,Telugu,Telugu,0,G0121
+P1249,India,India,Telugu,Telugu,0,G0121
+P1250,India,India,Telugu,Telugu,0,G0121
+P1251,India,India,Telugu,Telugu,0,G0003
+P1252,India,India,Telugu,Telugu,0,G0003
+P1253,India,India,Telugu,Telugu,1,G0674
+P1254,India,India,Telugu,Telugu,1,G1235
+P1255,India,India,Telugu,Telugu,0,G1235
+P1256,India,India,Telugu,Telugu,1,G0990
+P1257,India,India,Marati,Marati,1,G0803
+P1258,India,India,Telugu,Telugu,0,G1451
+P1259,India,India,Telugu,Telugu,0,G1451
+P1260,India,India,Telugu,Telugu,0,G1342
+P1261,India,India,Telugu,Telugu,0,G0211
+P1262,India,India,Telugu,Telugu,0,G0211
+P1263,India,India,Telugu,Telugu,1,G1188
+P1264,India,India,Telugu,Telugu,0,G1188
+P1265,India,India,Telugu,Telugu,0,G1188
+P1266,India,India,Telugu,Telugu,0,G1188
+P1267,India,India,Telugu,Telugu,0,G0665
+P1268,India,India,Hindi,Hindi,0,G0551
+P1269,India,India,Telugu,Telugu,0,G0829
+P1270,India,India,Tamil,Tamil,0,G0014
+P1271,India,India,Telugu,Telugu,0,G0498
+P1272,India,India,Telugu,Telugu,0,G0860
+P1273,India,India,Telugu,Telugu,0,G1257
+P1274,India,India,Telugu,Telugu,0,G0107
+P1275,India,India,Telugu,Telugu,0,G1202
+P1276,India,India,Telugu,Telugu,0,G0755
+P1277,India,India,Telugu,Telugu,0,G0755
+P1278,India,India,Telugu,Telugu,0,G0647
+P1279,India,India,Telugu,Telugu,0,G1207
+P1280,India,India,Telugu,Telugu,0,G1207
+P1281,India,India,Telugu,Telugu,0,G1188
+P1282,India,India,Telugu,Telugu,0,G0888
+P1283,India,India,Telugu,Telugu,0,G1389
+P1284,India,India,Telugu,Telugu,0,G0829
+P1285,India,India,Telugu,Telugu,0,G0829
+P1286,India,India,Telugu,Telugu,0,G1089
+P1287,India,India,Telugu,Telugu,0,G1089
+P1288,India,India,Telugu,Telugu,0,G1089
+P1289,India,India,Telugu,Telugu,1,G1188
+P1290,India,India,Telugu,Telugu,0,G1188
+P1291,India,India,Telugu,Telugu,0,G0211
+P1292,India,India,Telugu,Telugu,0,G0247
+P1293,India,India,Telugu,Telugu,0,G0247
+P1294,India,India,Telugu,Telugu,0,G0014
+P1295,India,India,Hindi,Hindi,0,G0092
+P1296,India,India,Telugu,Telugu,0,G0014
+P1297,India,India,Telugu,Telugu,0,G1235
+P1298,India,India,Telugu,Telugu,0,G1235
+P1299,India,India,Telugu,Telugu,0,G0221
+P1300,India,India,Telugu,Telugu,1,G0211
+P1301,India,India,Telugu,Telugu,1,G0205
+P1302,India,India,Telugu,Telugu,0,G0205
+P1303,India,India,Telugu,Telugu,1,G0427
+P1304,India,India,Telugu,Telugu,0,G0071
+P1305,India,India,Telugu,Telugu,0,G0071
+P1306,India,India,Telugu,Telugu,0,G0071
+P1307,India,India,Telugu,Telugu,0,G0645
+P1308,India,India,Telugu,Telugu,0,G0314
+P1309,India,India,Telugu,Telugu,0,G0314
+P1310,India,India,Telugu,Telugu,0,G1197
+P1311,India,India,Telugu,Telugu,0,G0183
+P1312,India,India,Telugu,Telugu,0,G0079
+P1313,India,India,Telugu,Telugu,0,G1311
+P1314,India,India,Telugu,Telugu,0,G1311
+P1315,India,India,Telugu,Telugu,0,G1049
+P1316,India,India,Telugu,Telugu,0,G0211
+P1317,India,India,Telugu,Telugu,0,G1256
+P1318,India,India,Telugu,Telugu,0,G1256
+P1319,India,India,Kannada,Kannada,0,G1427
+P1320,India,India,Telugu,Telugu,0,G0246
+P1321,India,India,Telugu,Telugu,0,G1334
+P1322,India,India,Telugu,Telugu,0,G1241
+P1323,India,India,Telugu,Telugu,0,G1241
+P1324,India,India,Tamil,Tamil,0,G1320
+P1325,India,India,Tamil,Tamil,0,G0524
+P1326,India,India,Telugu,Telugu,0,G0909
+P1327,India,India,Telugu,Telugu,0,G0665
+P1328,India,India,Telugu,Telugu,0,G0734
+P1329,India,India,Telugu,Telugu,0,G0734
+P1330,India,India,Telugu,Telugu,0,G1188
+P1331,India,India,Telugu,Telugu,0,G0552
+P1332,India,India,Telugu,Telugu,1,G1074
+P1333,India,India,Telugu,Telugu,0,G0829
+P1334,India,India,Telugu,Telugu,0,G0829
+P1335,India,India,Telugu,Telugu,0,G0838
+P1336,India,India,Telugu,Telugu,0,G0106
+P1337,India,India,Telugu,Telugu,0,G0332
+P1338,India,India,Telugu,Telugu,0,G0071
+P1339,India,India,Telugu,Telugu,0,G0071
+P1340,India,India,Telugu,Telugu,0,G0071
+P1341,India,India,Malayalam,Malayalam,0,G1081
+P1342,India,India,Tamil,Tamil,0,G0466
+P1343,India,India,Tamil,Tamil,0,G0466
+P1344,India,India,Telugu,Telugu,0,G1055
+P1345,India,India,Telugu,Telugu,0,G0704
+P1346,India,India,Tamil,Tamil,0,G1182
+P1347,India,India,Telugu,Telugu,0,G0787
+P1348,India,India,Telugu,Telugu,0,G0211
+P1349,India,India,Telugu,Telugu,0,G0211
+P1350,India,India,Telugu,Telugu,0,G0026
+P1351,India,India,Telugu,Telugu,0,G0211
+P1352,India,India,Telugu,Telugu,0,G0211
+P1353,India,India,Telugu,Telugu,0,G0211
+P1354,India,India,Telugu,Telugu,0,G0211
+P1355,India,India,Telugu,Telugu,0,G0211
+P1356,India,India,Telugu,Telugu,0,G0211
+P1357,India,India,Telugu,Telugu,0,G0211
+P1358,India,India,Telugu,Telugu,0,G1306
+P1359,India,India,Telugu,Telugu,0,G1306
+P1360,India,India,Telugu,Telugu,0,G1306
+P1361,India,India,Telugu,Telugu,0,G1306
+P1362,India,India,Tamil,Tamil,1,G0771
+P1363,India,India,Telugu,Telugu,0,G0600
+P1364,India,India,Telugu,Telugu,0,G1207
+P1365,India,India,Hindi,Hindi,1,G1316
+P1366,India,India,Tamil,Tamil,1,G1066
+P1367,India,India,Malayalam,Malayalam,0,G0576
+P1368,India,India,Hindi,Hindi,0,G0966
+P1369,India,India,Hindi,Hindi,1,G1406
+P1370,India,India,Telugu,Telugu,0,G0645
+P1371,India,India,Hindi,Hindi,1,G1406
+P1372,India,India,Panjabi,Panjabi,0,G1095
+P1373,India,India,Telugu,Telugu,0,G0107
+P1374,India,India,Telugu,Telugu,0,G1055
+P1375,India,India,Telugu,Telugu,1,G0768
+P1376,India,India,Telugu,Telugu,0,G0768
+P1377,India,India,Telugu,Telugu,0,G1151
+P1378,India,India,Hindi,Hindi,0,G1040
+P1379,India,India,Hindi,Hindi,1,G0259
+P1380,India,India,Tamil,Tamil,0,G1272
+P1381,India,India,Telugu,Telugu,0,G0071
+P1382,India,India,Telugu,Telugu,0,G0071
+P1383,India,India,Telugu,Telugu,0,G0071
+P1384,India,India,Telugu,Telugu,0,G0734
+P1385,India,India,Telugu,Telugu,0,G0734
+P1386,India,India,Hindi,Hindi,0,G0398
+P1387,India,India,Tamil,Tamil,0,G0938
+P1388,India,India,Telugu,Telugu,0,G1082
+P1389,India,India,Telugu,Telugu,0,G1087
+P1390,India,India,Telugu,Telugu,0,G0597
+P1391,India,India,Telugu,Telugu,1,G0380
+P1392,India,India,Telugu,Telugu,0,G1103
+P1393,India,India,Telugu,Telugu,0,G0107
+P1394,India,India,Kannada,Kannada,0,G1188
+P1395,India,India,Kannada,Kannada,0,G1188
+P1396,India,India,Telugu,Telugu,0,G0909
+P1397,India,India,Telugu,Telugu,0,G1003
+P1398,India,India,Telugu,Telugu,0,G0860
+P1399,India,India,Telugu,Telugu,0,G0860
+P1400,India,India,Tamil,Tamil,0,G0368
+P1401,India,India,Telugu,Telugu,0,G0326
+P1402,India,India,Tamil,Tamil,0,G1320
+P1403,India,India,Hindi,Hindi,0,G1316
+P1404,India,India,Hindi,Hindi,0,G1316
+P1405,India,India,Hindi,Hindi,0,G1316
+P1406,India,India,Telugu,Telugu,0,G0909
+P1407,India,India,Tamil,Tamil,0,G0311
+P1408,India,India,Tamil,Tamil,0,G0311
+P1409,India,India,Telugu,Telugu,0,G1363
+P1410,India,India,Bengali,Bengali,0,G0002
+P1411,India,India,Bengali,Bengali,0,G0002
+P1412,India,India,Hindi,Hindi,0,G0398
+P1413,India,India,Kannada,Kannada,0,G1376
+P1414,India,India,Telugu,Telugu,0,G1188
+P1415,India,India,Telugu,Telugu,1,G1342
+P1416,India,India,Telugu,Telugu,1,G1102
+P1417,India,India,Hindi,Hindi,0,G0580
+P1418,India,India,Telugu,Telugu,1,G0711
+P1419,India,India,Hindi,Hindi,0,G0067
+P1420,India,India,Telugu,Telugu,0,G1392
+P1421,India,India,Telugu,Telugu,0,G0909
+P1422,India,India,Tamil,Tamil,0,G1051
+P1423,India,India,Tamil,Tamil,0,G1051
+P1424,India,India,Telugu,Telugu,0,G0732
+P1425,India,India,Telugu,Telugu,0,G1200
+P1426,India,India,Hindi,Hindi,0,G1418
+P1427,India,India,Hindi,Hindi,0,G1408
+P1428,India,India,Telugu,Telugu,1,G0030
+P1429,India,India,Tamil,Tamil,0,G1356
+P1430,India,India,Malayalam,Malayalam,0,G0412
+P1431,India,India,Telugu,Telugu,0,G0071
+P1432,India,India,Telugu,Telugu,0,G0071
+P1433,India,India,Telugu,Telugu,1,G0071
+P1434,India,India,Tamil,Tamil,0,G0014
+P1435,India,India,Telugu,Telugu,1,G0459
+P1436,India,India,Telugu,Telugu,0,G0107
+P1437,India,India,Telugu,Telugu,0,G1003
+P1438,India,India,Telugu,Telugu,0,G1188
+P1439,India,India,Telugu,Telugu,1,G1188
+P1440,India,India,Telugu,Telugu,0,G1188
+P1441,India,India,Telugu,Telugu,1,G1216
+P1442,India,India,Telugu,Tamil,0,G0176
+P1443,India,India,Telugu,Telugu,0,G1138
+P1444,India,India,Telugu,Telugu,1,G1048
+P1445,India,India,Malayalam,Telugu,0,G0107
+P1446,India,India,Telugu,Telugu,0,G0372
+P1447,India,India,Telugu,Telugu,0,G0734
+P1448,India,India,Marvari,Marvari,1,G0169
+P1449,India,India,Marvari,Marvari,0,G0169
+P1450,India,India,Telugu,Telugu,0,G0860
+P1451,India,India,Telugu,Telugu,0,G0860
+P1452,India,India,Telugu,Telugu,0,G1306
+P1453,India,India,Telugu,Telugu,0,G1306
+P1454,India,India,Telugu,Telugu,0,G1306
+P1455,India,India,Telugu,Telugu,0,G0247
+P1456,India,India,Telugu,Telugu,0,G1319
+P1457,India,India,Telugu,Telugu,1,G1319
+P1458,India,India,Hindi,Hindi,1,G0028
+P1459,India,India,Telugu,Telugu,1,G0642
+P1460,India,India,Tamil,Tamil,0,G0466
+P1461,India,India,Tamil,Tamil,0,G0466
+P1462,India,India,Tamil,Tamil,0,G0466
+P1463,India,India,Telugu,Telugu,0,G0014
+P1464,India,India,Telugu,Telugu,0,G0014
+P1465,India,India,Telugu,Telugu,0,G0014
+P1466,India,India,Telugu,Telugu,0,G1207
+P1467,India,India,Telugu,Telugu,1,G0817
+P1468,India,India,Telugu,Telugu,0,G0803
+P1469,UK,UK,English,English,0,G0270
+P1470,UK,UK,English,English,0,G0270
+P1471,UK,UK,English,English,0,G0814
+P1472,UK,UK,English,English,0,G0814
+P1473,Japan,UK,English,English,0,G0814
+P1474,UK,UK,English,English,0,G0663
+P1475,UK,UK,English,English,0,G0022
+P1476,UK,UK,English,English,0,G0448
+P1477,UK,UK,English,English,0,G0660
+P1478,Nicaragua,UK,English,English,0,G0660
+P1479,UK,UK,English,English,0,G0660
+P1480,UK,UK,English,English,0,G0660
+P1481,UK,UK,English,English,0,G0660
+P1482,UK,UK,English,English,0,G0660
+P1483,UK,UK,English,English,0,G0660
+P1484,UK,UK,English,English,0,G0660
+P1485,UK,UK,English,English,0,G0561
+P1486,UK,USA,English,English,0,G0561
+P1487,UK,UK,English,English,0,G0743
+P1488,UK,UK,English,English,0,G0743
+P1489,UK,UK,English,English,0,G0743
+P1490,UK,UK,English,English,1,G0743
+P1491,UK,UK,English,English,0,G0743
+P1492,UK,UK,English,English,0,G0743
+P1493,UK,UK,English,English,0,G0278
+P1494,UK,UK,English,English,0,G1366
+P1495,UK,UK,English,English,0,G1366
+P1496,UK,UK,English,English,0,G0555
+P1497,UK,UK,English,English,0,G0555
+P1498,UK,UK,English,English,0,G0555
+P1499,UK,UK,English,English,0,G0555
+P1500,UK,UK,English,English,0,G0555
+P1501,UK,UK,English,English,0,G0555
+P1502,UK,UK,English,English,0,G0589
+P1503,UK,UK,English,English,0,G0589
+P1504,UK,UK,English,English,0,G0589
+P1505,UK,UK,English,English,0,G0589
+P1506,UK,UK,English,English,0,G0830
+P1507,UK,UK,English,English,0,G0830
+P1508,UK,UK,English,English,0,G0830
+P1509,UK,UK,English,English,0,G0840
+P1510,UK,UK,English,English,0,G0277
+P1511,UK,UK,English,English,0,G0277
+P1512,UK,UK,English,English,0,G0277
+P1513,UK,UK,English,English,0,G0277
+P1514,UK,UK,English,English,0,G0277
+P1515,UK,UK,English,English,0,G0277
+P1516,USA,USA,English,English,0,G1007
+P1517,USA,USA,English,English,0,G0934
+P1518,USA,USA,English,English,0,G0934
+P1519,Canada,USA,English,French,0,G0827
+P1520,USA,USA,English,English,0,G0226
+P1521,USA,USA,English,English,0,G0226
+P1522,USA,USA,English,English,0,G0226
+P1523,USA,USA,English,English,0,G0226
+P1524,USA,USA,English,English,0,G0226
+P1525,USA,USA,English,English,0,G0226
+P1526,USA,USA,English,English,0,G1377
+P1527,USA,USA,English,English,0,G1377
+P1528,USA,USA,English,English,0,G1377
+P1529,USA,USA,English,English,0,G1269
+P1530,USA,USA,English,English,0,G1269
+P1531,USA,USA,English,English,0,G1269
+P1532,USA,USA,English,English,0,G1269
+P1533,USA,USA,English,English,0,G1269
+P1534,USA,USA,English,English,0,G1415
+P1535,USA,USA,English,English,0,G0292
+P1536,USA,USA,English,English,0,G0292
+P1537,USA,USA,English,English,0,G0292
+P1538,USA,USA,English,English,0,G0292
+P1539,USA,USA,English,English,0,G0292
+P1540,USA,USA,English,English,0,G0745
+P1541,USA,USA,English,English,0,G0745
+P1542,USA,USA,English,English,0,G1126
+P1543,USA,USA,English,English,0,G1126
+P1544,USA,USA,English,English,0,G0132
+P1545,USA,USA,English,English,0,G0132
+P1546,USA,USA,English,English,0,G0557
+P1547,USA,USA,English,English,0,G0625
+P1548,USA,USA,English,English,0,G0625
+P1549,USA,USA,English,English,0,G0996
+P1550,USA,USA,English,English,0,G0996
+P1551,USA,USA,English,English,0,G0996
+P1552,USA,USA,English,English,0,G0996
+P1553,USA,USA,English,English,0,G0172
+P1554,USA,USA,English,English,0,G0172
+P1555,USA,USA,English,English,0,G1299
+P1556,USA,USA,English,English,0,G1299
+P1557,USA,USA,English,English,0,G0500
+P1558,USA,USA,English,English,1,G0500
+P1559,USA,USA,English,English,0,G0500
+P1560,USA,USA,English,English,0,G0500
+P1561,USA,USA,English,English,0,G0500
+P1562,USA,USA,English,English,0,G0500
+P1563,USA,USA,English,English,0,G0155
+P1564,USA,USA,English,English,0,G0155
+P1565,USA,USA,English,English,0,G0646
+P1566,USA,USA,English,English,0,G0646
+P1567,USA,USA,English,English,0,G0646
+P1568,USA,USA,English,English,0,G0646
+P1569,Mexico,Mexico,Spanish,Spanish,1,G0245
+P1570,Mexico,Mexico,Spanish,Spanish,1,G0245
+P1571,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1572,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1573,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1574,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1575,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1576,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1577,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1578,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1579,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1580,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1581,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1582,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1583,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1584,Mexico,Mexico,Spanish,Spanish,0,G0245
+P1585,Mexico,Mexico,Spanish,Spanish,0,G0323
+P1586,Mexico,Mexico,Spanish,Spanish,0,G0323
+P1587,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1588,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1589,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1590,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1591,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1592,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1593,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1594,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1595,Mexico,Mexico,Spanish,Spanish,1,G1078
+P1596,Mexico,Mexico,Spanish,Spanish,1,G0724
+P1597,Mexico,USA,Spanish,English,0,G0724
+P1598,Mexico,Mexico,Spanish,Spanish,0,G1339
+P1599,USA,USA,English,English,0,G1430
+P1600,USA,USA,English,English,0,G1430
+P1601,USA,USA,English,English,0,G1430
+P1602,Mexico,Mexico,Spanish,Spanish,0,G0177
+P1603,Chile,Mexico,Spanish,Spanish,0,G0554
+P1604,Mexico,Mexico,Spanish,Spanish,0,G1012
+P1605,USA,USA,Spanish,Spanish,0,G0204
+P1606,USA,USA,Spanish,Spanish,0,G0204
+P1607,USA,USA,English,English,0,G1379
+P1608,USA,USA,English,English,0,G1379
+P1609,Mexico,Mexico,Spanish,Spanish,0,G0519
+P1610,Mexico,Mexico,Spanish,Spanish,0,G0519
+P1611,Mexico,Mexico,Spanish,Spanish,0,G1292
+P1612,Mexico,Mexico,Spanish,Spanish,0,G1292
+P1613,Mexico,Mexico,Spanish,Spanish,0,G1292
+P1614,Mexico,Mexico,Spanish,Spanish,0,G1292
+P1615,Venezula,Venezula,Spanish,Spanish,0,G0821
+P1616,Venezula,USA,Spanish,English,0,G0821
+P1617,Venezula,USA,Spanish,English,0,G0821
+P1618,Argentina,Argentina,Spanish,Spanish,0,G0263
+P1619,Argentina,Argentina,Spanish,Spanish,0,G0263
+P1620,USA,USA,English,English,0,G0541
+P1621,USA,USA,English,English,0,G0541
+P1622,USA,USA,English,English,0,G0541
+P1623,USA,USA,English,English,0,G0541
+P1624,USA,USA,English,English,0,G0541
+P1625,USA,USA,English,English,0,G0541
+P1626,USA,USA,English,English,0,G0541
+P1627,USA,USA,English,English,0,G0541
+P1628,USA,USA,English,English,0,G0541
+P1629,USA,USA,English,English,0,G0440
+P1630,USA,USA,English,English,0,G0929
+P1631,USA,USA,English,English,0,G0896
+P1632,USA,USA,English,English,0,G0896
+P1633,USA,USA,English,English,0,G0896
+P1634,USA,USA,English,English,0,G0896
+P1635,USA,USA,English,English,0,G0896
+P1636,USA,USA,English,English,0,G0896
+P1637,USA,USA,English,English,0,G0896
+P1638,USA,USA,English,English,0,G0896
+P1639,USA,USA,English,English,0,G0896
+P1640,USA,USA,English,English,0,G0896
+P1641,USA,USA,English,English,0,G0608
+P1642,USA,USA,English,English,0,G0608
+P1643,USA,USA,English,English,0,G0244
+P1644,USA,USA,English,English,0,G0963
+P1645,USA,USA,English,English,0,G0963
+P1646,USA,USA,English,English,0,G0963
+P1647,USA,USA,English,English,0,G0963
+P1648,USA,USA,English,English,0,G0963
+P1649,USA,USA,English,English,0,G0964
+P1650,USA,USA,English,English,0,G0964
+P1651,USA,USA,English,English,0,G0964
+P1652,USA,USA,English,English,0,G0964
+P1653,USA,USA,English,English,0,G1330
+P1654,UK,USA,English,English,0,G1403
+P1655,USA,USA,English,English,0,G1403
+P1656,UK,USA,English,English,0,G1403
+P1657,USA,USA,English,English,0,G1403
+P1658,USA,USA,English,English,0,G0948
+P1659,USA,USA,English,English,0,G0948
+P1660,Germany,USA,English,German,0,G0948
+P1661,USA,USA,English,German,0,G0948
+P1662,USA,USA,English,English,0,G0241
+P1663,USA,USA,English,English,0,G1346
+P1664,USA,USA,English,English,1,G1289
+P1665,USA,USA,English,English,0,G0800
+P1666,USA,USA,English,English,0,G0800
+P1667,India,India,"Hindi, Nepali",Hindi,0,G0779
+P1668,India,India,"Hindi, Bengali",Hindi,0,G1381
+P1669,India,India,"Hindi, Marathi",Marathi,0,G0063
+P1670,India,India,"Hindi, Bengali",Bengali,0,G0280
+P1671,India,India,Hindi,Hindi,0,G0328
+P1672,India,India,"Hindi,Tamil","Tamil,Hindi",0,G0535
+P1673,India,India,Hindi,Hindi,0,G1362
+P1674,India,India,Hindi,Hindi,0,G1362
+P1675,India,India,"Hindi,Marathi","Marathi,English",0,G0661
+P1676,India,India,"Hindi,Marathi","Hindi,Marathi,English",0,G0661
+P1677,India,India,"Hindi,Marathi,English","Hindi,Marathi,English",0,G1369
+P1678,India,India,"Hindi,Marathi","Hindi,Marathi,English",0,G0210
+P1679,India,India,"Marathi,Hindi","English,Marathi,English",0,G0057
+P1680,India,India,"Marathi,Hindi","Marathi,English,Hindi",0,G0299
+P1681,India,India,Marathi,Marathi,0,G0680
+P1682,India,India,Punjabi,"Hindi,Marathi,Punjabi",0,G1271
+P1683,India,India,"Marathi,Hindi,English","English,Marathi",0,G0993
+P1684,India,India,"Marathi,Hindi,English","English,Marathi",0,G0993
+P1685,India,India,"Marathi,Hindi,English,Bengali","Hindi,Marathi,Bengali,English",0,G0587
+P1686,India,India,"Marathi,Hindi,English,Bengali","Hindi,Marathi,Bengali,English",0,G0587
+P1687,India,India,Punjabi,"Hindi,Punjabi,English",0,G0342
+P1688,India,India,Marathi,"Marathi, English",0,G0751
+P1689,India,India,Marathi,"Marathi, English",0,G0751
+P1690,India,India,Marathi,"Marathi,Hindi,English",0,G1275
+P1691,India,India,Marathi,"Marathi,Hindi,English",0,G1275
+P1692,India,India,Punjabi,"Hindi,Punjabi,English",0,G0862
+P1693,India,India,Punjabi,"Hindi,Punjabi,English",0,G0862
+P1694,India,India,Punjabi,"Hindi,Punjabi,English",0,G1300
+P1695,India,India,Punjabi,"Hindi,Punjabi,English",0,G1300
+P1696,India,India,Punjabi,"Hindi,Punjabi,English",0,G1300
+P1697,India,India,Punjabi,"Hindi,Punjabi,English",0,G1300
+P1698,India,India,Punjabi,"Hindi,Gujarati,English",0,G1300
+P1699,India,India,Gujarati,"Hindi,Gujarati,English",0,G0315
+P1700,India,India,Gujarati,"Hindi,Gujarati,English",0,G0315
+P1701,India,India,Gujarati,"Hindi,Gujarati,English",0,G0315
+P1702,India,India,Gujarati,"Hindi,Gujarati,English",0,G0315
+P1703,India,India,Marathi,"Hindi,Marathi,Punjabi,English",0,G1237
+P1704,India,India,Marathi,"Hindi,Marathi,Bengali,English",0,G0587
+P1705,India,India,Marathi,"Hindi,Marathi,Bengali,English",0,G0587
+P1706,India,India,Gujarati,"Hindi,Gujarati,Punjabi,English",0,G0133
+P1707,India,India,Gujarati,"Hindi,Gujarati,Punjabi,English",0,G0133
+P1708,India,India,Punjabi,"Hindi,Punjabi,English",0,G0587
+P1709,India,India,Punjabi,"Hindi,Punjabi,English",0,G0466
+P1710,India,India,Punjabi,"Hindi,Punjabi,English",0,G0466
+P1711,India,India,Punjabi,"Hindi,Punjabi,English",0,G0466
+P1712,India,India,Punjabi,"Hindi,Punjabi,English",0,G0466
+P1713,India,India,Punjabi,"Hindi,Punjabi,English",0,G0820
+P1714,India,India,Punjabi,"Hindi,Punjabi,English",0,G0820
+P1715,India,India,Punjabi,"Hindi,Punjabi,English",0,G0820
+P1716,India,India,Punjabi,"Hindi,Punjabi,English",0,G0468
+P1717,India,India,Tulu,"Hindi,Tulu,English",0,G1282
+P1718,India,India,Tulu,"Hindi,Tulu,English",0,G1282
+P1719,India,India,Hindi,"Hindi,Punjabi,English",0,G0753
+P1720,India,India,Hindi,"Hindi,English",0,G1316
+P1721,India,India,Hindi,"Hindi,English",0,G1316
+P1722,India,India,Kannada,"Hindi,English",0,G0031
+P1723,India,India,Kannada,"Hindi,English",0,G0031
+P1724,India,India,Punjabi,"Hindi,Punjabi,English",0,G0611
+P1725,India,India,Punjabi,"Hindi,Punjabi,English",0,G0611
+P1726,India,India,Marathi,"Hindi,Marathi,English",0,G1314
+P1727,India,India,Marathi,"Hindi,Marathi,English",0,G1458
+P1728,India,India,Punjabi,"Hindi,Punjabi,English",0,G0217
+P1729,India,India,Marathi,"Hindi,Marathi,English",0,G0763
+P1730,India,India,Marathi,"Hindi,Marathi,English",0,G0763
+P1731,India,India,Punjabi,"Hindi,English",0,G1348
+P1732,India,India,Hindi,"Hindi,English",0,G0792
+P1733,India,India,Hindi,"Hindi,English",0,G0792
+P1734,India,India,Hindi,"Hindi,English",0,G0933
+P1735,India,India,Hindi,"Hindi,English",0,G0933
+P1736,India,India,Hindi,"Hindi,English",0,G0933
+P1737,India,India,Hindi,"Hindi,English",0,G0518
+P1738,India,India,Hindi,"Hindi,English",0,G0518
+P1739,India,India,Marahi,"Marathi,Hindi,English",0,G0740
+P1740,India,India,Marahi,"Marathi,Hindi,English",0,G0740
+P1741,India,India,Marahi,"Marathi,Hindi,English",0,G0740
+P1742,India,India,Hindi,"Hindi,English",0,G0201
+P1743,India,India,"Hindi, English","Hindi, English",1,G0034
+P1744,India,India,Hindi,English,0,G0405
+P1745,India,India,"English, Hindi",English,0,G1324
+P1746,India,India,English,Punjabi,0,G1354
+P1747,India,India,"Hindi, English",Hindi,0,G0652
+P1748,India,India,Hindi,English,0,G0150
+P1749,India,India,Hindi,Hindi,0,G0767
+P1750,India,India,Marathi,Marathi,0,G0103
+P1751,India,India,Hindi,"Hindi, English",0,G0505
+P1752,India,India,Marathi,Marathi,0,G1118
+P1753,India,India,"Hindi, English",English,0,G1210
+P1754,India,India,"Hindi, English","Hindi, English",0,G1255
+P1755,India,India,English,English,0,G1302
+P1756,India,India,"Hindi, English","Hindi, English",0,G1024
+P1757,India,India,"Hindi, English",English,0,G0231
+P1758,India,India,English,English,0,G0289
+P1759,India,India,Hindi,English,0,G0156
+P1760,India,India,Hindi,English,0,G0483
+P1761,India,India,Hindi,English,0,G1300
+P1762,India,India,English,English,0,G0913
+P1763,India,India,Hindi,Marathi,0,G0043
+P1764,India,India,Hindi,"Hindi, English",0,G0717
+P1765,India,India,"Hindi, English","Hindi, English",0,G1239
+P1766,India,India,English,English,0,G1198
+P1767,India,India,"Hindi, English",Hindi,0,G0145
+P1768,India,India,"Hindi, English",English,0,G1237
+P1769,India,India,Sindhi,English,0,G1010
+P1770,India,India,Hindi,English,0,G0259
+P1771,India,India,Punjabi,"Hindi, English",0,G0696
+P1772,India,India,Telugu,English,1,G1436
+P1773,India,India,English,Telugu,0,G1436
+P1774,India,India,English,English,0,G0910
+P1775,India,India,English,English,0,G1357
+P1776,India,India,Hindi,Hindi,0,G1184
+P1777,India,India,Marathi,"Marathi,English",0,G1127
+P1778,India,India,"Marathi,English","English,Marathi",0,G0110
+P1779,India,India,"Marathi,Hindi,English","English,Marathi",0,G0124
+P1780,India,India,"Marathi,Hindi,English","English,Marathi",0,G0844
+P1781,India,India,"Marathi,Hindi,English","English,Marathi",0,G0844
+P1782,India,India,"Hindi,Gujarati","Hindi,Gujarati",0,G1160
+P1783,India,India,"Bengali,Hindi,English","Hindi,Bengali,English",0,G1387
+P1784,India,India,"Hindi, bengali,English","Hindi,Bengali, English",0,G0852
+P1785,India,India,"Hindi,Bengali","Hindi,Bengali,English",0,G1204
+P1786,India,India,"Hindi,Bengali","Hindi,Bengali,English",0,G1204
+P1787,India,India,Oriya,Oriya,0,G0360
+P1788,India,India,Oriya/Odia,Oriya,0,G0503
+P1789,India,India,Gujarati,Gujarati,0,G0683
+P1790,India,India,Marathi,"Marathi,Hindi,English",0,G0824
+P1791,India,India,Punjabi,Punjabi,0,G0185
+P1792,India,India,Marathi,"Marathi,English",0,G0493
+P1793,India,India,Hindi,"Hindi,English",0,G0054
+P1794,India,India,"Gujarati,Hindi","Hindi,English",0,G0516
+P1795,India,India,"Hindi,English","Hindi,English",0,G0580
+P1796,India,India,"Hindi,English","Hindi,English",0,G0620
+P1797,India,India,"Hindi,English","Hindi,English",0,G0620
+P1798,India,India,"Hindi,English","Hindi,English",0,G0808
+P1799,India,India,English,English,0,G0818
+P1800,India,India,English,English,0,G0818
+P1801,India,India,English,English,0,G0818
+P1802,India,India,English,Hindi,0,G0958
+P1803,India,India,English,English,0,G0958
+P1804,India,India,English,English,0,G0199
+P1805,India,India,English,English,0,G0199
+P1806,India,India,English,English,0,G0199
+P1807,India,India,Hindi,Hindi,0,G0719
+P1808,India,India,English,English,0,G0196
+P1809,India,India,"Bengali,Hindi,English","Bengali,English",0,G1284
+P1810,India,India,Hindi,"Hindi,English",0,G1060
+P1811,India,India,"Hindi,Assamese,English","Assamese,Hindi,English",0,G0065
+P1812,India,India,"Hindi,Bengali,English","Hindi,English",0,G0580
+P1813,India,India,"Hindi,Bengali,English","Hindi,English",0,G0580
+P1814,India,India,"Marathi,Hindi,English","Marathi,Hindi,English",0,G1019
+P1815,India,India,"English,Tamil,Hindi","English,Hindi",0,G0910
+P1816,India,India,"Marathi,Hindi,English","Marathi,Hindi,English",0,G0473
+P1817,India,India,Punjabi,"Punjabi,Hindi",0,G1393
+P1818,India,India,"Marathi,Hindi,English","Marathi,Hindi,English",0,G1437
+P1819,India,India,"Marathi,Hindi,English","Marathi,Hindi,English",0,G1437
+P1820,India,India,"Marathi,Hindi,English","Marathi,Hindi,English",0,G1437
+P1821,India,India,"Marathi,Hindi,English","Marathi,Hindi,English",0,G0766
+P1822,India,India,Hindi,English,0,G0366
+P1823,India,India,Hindi,Marathi,0,G0366
+P1824,India,India,Marathi,Marathi,0,G1305
+P1825,India,India,English,English,0,G0129
+P1826,India,India,English,English,0,G0933
+P1827,India,India,English,Hindi,0,G1333
+P1828,India,India,English,Marathi,0,G1333
+P1829,India,India,English,Marathi,0,G1333
+P1830,India,India,"Hindi,Sindhi,English",Sindhi,0,G0856
+P1831,INDIA,INDIA,Hindi,Hindi,0,G0175
+P1832,INDIA,INDIA,Telugu,Telugu,0,G0989
+P1833,INDIA,INDIA,Hindi,Hindi,0,G0520
+P1834,INDIA,INDIA,Telugu,Telugu,0,G1102
+P1835,INDIA,INDIA,Telugu,Telugu,0,G1102
+P1836,INDIA,INDIA,Telugu,Telugu,0,G1102
+P1837,INDIA,INDIA,Telugu,Telugu,0,G1102
+P1838,INDIA,INDIA,Telugu,English,0,G0706
+P1839,INDIA,INDIA,Hindi,Hindi,0,G1405
+P1840,INDIA,INDIA,Hindi,Hindi,0,G0953
+P1841,INDIA,INDIA,Hindi,Hindi,0,G0859
+P1842,INDIA,INDIA,Hindi,Hindi,0,G1077
+P1843,INDIA,INDIA,Hindi,Hindi,0,G0775
+P1844,INDIA,INDIA,Hindi,Hindi,0,G0819
+P1845,INDIA,INDIA,Telugu,Telugu,0,G0456
+P1846,INDIA,INDIA,Telugu,Telugu,0,G1446
+P1847,INDIA,INDIA,"Punjabi,Hiindi","Punjabi,Hiindi",0,G0587
+P1848,INDIA,INDIA,kannada,kannada,0,G1370
+P1849,INDIA,INDIA,Hindi,Hindi,0,G1029
+P1850,INDIA,INDIA,Hindi,Hindi,0,G0932
+P1851,INDIA,INDIA,"Malayalam,English","Malayalam,English",0,G0262
+P1852,INDIA,INDIA,Telugu,Telugu,0,G1306
+P1853,INDIA,INDIA,Hindi,Hindi,0,G0133
+P1854,INDIA,INDIA,Hindi,Hindi,0,G0862
+P1855,INDIA,INDIA,Hindi,Hindi,0,G0342
+P1856,INDIA,INDIA,Hindi,Hindi,0,G0183
+P1857,INDIA,INDIA,Hindi,Hindi,0,G0873
+P1858,INDIA,INDIA,"Urdu,Hindi","Urdu,Hindi",0,G0421
+P1859,INDIA,INDIA,Telugu,Telugu,0,G1207
+P1860,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1861,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1862,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1863,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1864,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1865,INDIA,INDIA,Hindi,Hindi,0,G0684
+P1866,INDIA,INDIA,Hindi,Hindi,0,G0636
+P1867,INDIA,INDIA,Hindi,Hindi,0,G0636
+P1868,INDIA,INDIA,Hindi,Hindi,0,G0636
+P1869,INDIA,INDIA,Hindi,Hindi,0,G0047
+P1870,INDIA,INDIA,Hindi,Hindi,0,G0811
+P1871,INDIA,INDIA,Hindi,Hindi,0,G1434
+P1872,INDIA,INDIA,Hindi,Hindi,0,G0620
+P1873,INDIA,INDIA,Hindi,Hindi,0,G0457
+P1874,INDIA,INDIA,Hindi,Hindi,0,G0140
+P1875,INDIA,INDIA,Hindi,Hindi,0,G0765
+P1876,INDIA,INDIA,Hindi,Hindi,0,G0458
+P1877,INDIA,INDIA,Hindi,"Kannada,Hindi",0,G0015
+P1878,INDIA,INDIA,Hindi,Hindi,0,G1454
+P1879,INDIA,INDIA,Hindi,Hindi,0,G1454
+P1880,INDIA,INDIA,Hindi,Hindi,0,G0387
+P1881,INDIA,INDIA,Hindi,Hindi,0,G0387
+P1882,INDIA,INDIA,Hindi,Hindi,0,G0666
+P1883,INDIA,INDIA,Hindi,Hindi,0,G0666
+P1884,INDIA,INDIA,Hindi,Hindi,0,G1172
+P1885,INDIA,INDIA,Hindi,Hindi,0,G0631
+P1886,INDIA,INDIA,Hindi,Hindi,0,G0897
+P1887,INDIA,INDIA,Hindi,Hindi,0,G0897
+P1888,INDIA,INDIA,Hindi,Hindi,0,G0847
+P1889,INDIA,INDIA,Hindi,Hindi,0,G1208
+P1890,INDIA,INDIA,Hindi,Hindi,0,G1211
+P1891,INDIA,INDIA,Hindi,Hindi,0,G1179
+P1892,INDIA,INDIA,Hindi,Telugu,0,G1179
+P1893,INDIA,INDIA,Hindi,Hindi,0,G1326
+P1894,INDIA,INDIA,Hindi,Hindi,0,G1326
+P1895,INDIA,INDIA,Hindi,Hindi,0,G1326
+P1896,INDIA,INDIA,Hindi,Hindi,0,G1326
+P1897,INDIA,INDIA,Hindi,Hindi,0,G1326
+P1898,INDIA,INDIA,Hindi,Hindi,0,G1326
+P1899,INDIA,INDIA,Hindi,Hindi,0,G0793
+P1900,INDIA,INDIA,Hindi,Hindi,0,G0781
+P1901,INDIA,INDIA,Hindi,Hindi,0,G0781
+P1902,INDIA,INDIA,Hindi,Hindi,0,G0347
+P1903,INDIA,INDIA,Hindi,Hindi,0,G0347
+P1904,INDIA,INDIA,Hindi,Hindi,0,G0984
+P1905,INDIA,INDIA,Hindi,Hindi,0,G0984
+P1906,INDIA,INDIA,Hindi,Hindi,0,G0853
+P1907,INDIA,INDIA,Hindi,Hindi,1,G0074
+P1908,INDIA,INDIA,Hindi,Hindi,0,G1315
+P1909,INDIA,INDIA,Hindi,Hindi,0,G1315
+P1910,INDIA,INDIA,Hindi,Hindi,0,G1088
+P1911,INDIA,INDIA,Hindi,Hindi,0,G1088
+P1912,INDIA,INDIA,Hindi,Hindi,0,G0068
+P1913,INDIA,INDIA,Hindi,Hindi,0,G1009
+P1914,INDIA,INDIA,Hindi,Hindi,0,G0160
+P1915,INDIA,INDIA,Hindi,Hindi,0,G1024
+P1916,INDIA,INDIA,Hindi,Hindi,0,G1021
+P1917,INDIA,INDIA,Hindi,Hindi,0,G0467
+P1918,INDIA,INDIA,Hindi,Hindi,0,G0933
+P1919,INDIA,INDIA,Hindi,Hindi,0,G0466
+P1920,INDIA,INDIA,Hindi,Hindi,0,G0466
+P1921,INDIA,INDIA,Hindi,Telugu,0,G0466
+P1922,INDIA,INDIA,Hindi,Telugu,0,G0466
+P1923,INDIA,INDIA,Hindi,Telugu,0,G0466
+P1924,INDIA,INDIA,Hindi,Telugu,0,G0466
+P1925,INDIA,INDIA,Hindi,Telugu,0,G0466
+P1926,INDIA,INDIA,Hindi,Telugu,0,G0466
+P1927,INDIA,INDIA,Hindi,kannada,0,G0828
+P1928,INDIA,INDIA,Hindi,Hindi,0,G0467
+P1929,INDIA,INDIA,Hindi,Hindi,0,G1361
+P1930,INDIA,INDIA,Hindi,Hindi,0,G1037
+P1931,INDIA,INDIA,Malayalm,Malayalm,0,G1298
+P1932,INDIA,INDIA,Tamil,Tamil,0,G0558
+P1933,INDIA,INDIA,Hindi,Hindi,0,G0611
+P1934,INDIA,INDIA,Hindi,Hindi,0,G0611
+P1935,INDIA,INDIA,Hindi,Hindi,0,G0195
+P1936,INDIA,INDIA,Hindi,Hindi,0,G0176
+P1937,INDIA,INDIA,Hindi,Hindi,0,G0176
+P1938,INDIA,INDIA,Hindi,Hindi,0,G0910
+P1939,INDIA,INDIA,Hindi,Hindi,0,G0339
+P1940,INDIA,INDIA,Hindi,Hindi,0,G0339
+P1941,INDIA,INDIA,Hindi,Hindi,0,G0716
+P1942,INDIA,INDIA,Hindi,Hindi,0,G0217
+P1943,INDIA,INDIA,Hindi,Hindi,0,G1097
+P1944,INDIA,INDIA,Hindi,Hindi,1,G1097
+P1945,INDIA,INDIA,Hindi,Hindi,0,G0123
+P1946,INDIA,INDIA,Hindi,Hindi,1,G0123
+P1947,INDIA,INDIA,Hindi,Hindi,0,G0339
+P1948,INDIA,INDIA,Hindi,Hindi,0,G1081
+P1949,INDIA,INDIA,Hindi,Hindi,0,G0466
+P1950,INDIA,INDIA,Hindi,Hindi,0,G0466
+P1951,INDIA,INDIA,Hindi,Hindi,0,G1302
+P1952,INDIA,INDIA,Hindi,Hindi,0,G1302
+P1953,INDIA,INDIA,Hindi,Hindi,0,G1313
+P1954,INDIA,INDIA,Hindi,Hindi,0,G1313
+P1955,INDIA,INDIA,Hindi,Hindi,0,G0520
+P1956,INDIA,INDIA,Hindi,Hindi,0,G0520
+P1957,INDIA,INDIA,Hindi,Hindi,0,G0520
+P1958,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1959,INDIA,INDIA,Hindi,Hindi,0,G0958
+P1960,INDIA,INDIA,Hindi,Hindi,0,G1062
+P1961,INDIA,INDIA,Hindi,Hindi,0,G1062
+P1962,INDIA,INDIA,Hindi,Hindi,0,G0607
+P1963,INDIA,INDIA,Hindi,Hindi,0,G0913
+P1964,INDIA,INDIA,Hindi,Hindi,0,G0913
+P1965,INDIA,INDIA,Hindi,Hindi,0,G0933
+P1966,INDIA,INDIA,Hindi,Hindi,0,G0933
+P1967,INDIA,INDIA,Hindi,Hindi,0,G0933
+P1968,INDIA,INDIA,Hindi,Hindi,0,G0933
+P1969,INDIA,INDIA,Hindi,Hindi,0,G0933
+P1970,INDIA,INDIA,Hindi,Hindi,0,G1362
+P1971,INDIA,INDIA,Hindi,Hindi,0,G1362
+P1972,INDIA,INDIA,Hindi,Hindi,0,G1454
+P1973,INDIA,INDIA,Hindi,Hindi,0,G1454
+P1974,INDIA,INDIA,Hindi,Hindi,0,G0115
+P1975,INDIA,INDIA,Hindi,Hindi,0,G0115
+P1976,INDIA,INDIA,Hindi,Hindi,0,G0115
+P1977,INDIA,INDIA,Hindi,Hindi,0,G0121
+P1978,INDIA,INDIA,"Malayalam,English","Malayalam,English",0,G1428
+P1979,INDIA,INDIA,Hindi,Hindi,0,G0056
+P1980,INDIA,INDIA,Hindi,Hindi,0,G0056
+P1981,INDIA,INDIA,Hindi,Hindi,0,G0056
+P1982,INDIA,INDIA,Hindi,Hindi,0,G1258
+P1983,INDIA,INDIA,Hindi,Hindi,0,G0124
+P1984,INDIA,INDIA,Hindi,Hindi,0,G0410
+P1985,INDIA,INDIA,Hindi,Hindi,0,G0410
+P1986,INDIA,INDIA,Telugu,Telugu,0,G0107
+P1987,India,India,Marati,Marati,1,G1151
+P1988,India,India,Hindi,Hindi,0,G0873
+P1989,India,India,Telugu,Telugu,0,G0225
+P1990,India,India,Telugu,Telugu,0,G0988
+P1991,India,India,Telugu,Telugu,0,G0988
+P1992,India,India,Telugu,Telugu,0,G0872
+P1993,India,India,Hindi,Hindi,0,G0873
+P1994,India,India,Telugu,Telugu,0,G0247
+P1995,Ghana,Ghana,Twi,English,0,G0644
+P1996,Ghana,Ghana,English,English,0,G1140
+P1997,Ghana,Ghana,English,English,0,G1338
+P1998,Ghana,Ghana,English,English,0,G1015
+P1999,Ghana,Ghana,English,English,0,G0100
+P2000,Ghana,Ghana,English,English,0,G0712
+P2001,Ghana,Ghana,English,English,0,G0965
+P2002,Nigeria,Nigeria,English,English,0,G0710
+P2003,Nigeria,Nigeria,English,English,0,G0238
+P2004,Nigeria,Nigeria,English,English,0,G0581
+P2005,Nigeria,Nigeria,English,English,0,G0064
+P2006,Nigeria,Nigeria,English,English,0,G0773
+P2007,Nigeria,Nigeria,Pidgin,English,0,G0590
+P2008,Nigeria,Nigeria,Yoruba,English,0,G0407
+P2009,Ghana,Ghana,English,English,0,G0855
+P2010,Nigeria,Nigeria,English,English,0,G0849
+P2011,Nigeria,Nigeria,English,English,0,G0166
+P2012,Ghana,Ghana,Twi,English/Twi,0,G0950
+P2013,Nigeria,Nigeria,English,English,0,G1004
+P2014,Nigeria,Nigeria,English,English,0,G1331
+P2015,Nigeria,Nigeria,English,English,0,G0166
+P2016,Nigeria,Nigeria,English,English,0,G1072
+P2017,Nigeria,Nigeria,English,English,0,G0991
+P2018,Nigeria,Nigeria,English,English,0,G1331
+P2019,Nigeria,Nigeria,English,English,0,G0971
+P2020,Nigeria,Nigeria,English,English,0,G0396
+P2021,Nigeria,Nigeria,English,English,0,G1098
+P2022,Nigeria,Nigeria,English,English,0,G1321
+P2023,South Africa,South Africa,English/Swahili,English,0,G0595
+P2024,Nigeria,Nigeria,English,English,0,G1086
+P2025,Nigeria,Nigeria,English,English,0,G0381
+P2026,Nigeria,Nigeria,English,English,0,G0268
+P2027,Nigeria,Nigeria,English,English,0,G1422
+P2028,Nigeria,Nigeria,English,English,0,G0575
+P2029,Nigeria,USA,English,English,0,G0871
+P2030,Nigeria,Nigeria,English,English,0,G1390
+P2031,South Africa,South Africa,English,English,0,G0506
+P2032,South Africa,South Africa,English,English,0,G1036
+P2033,South Africa,South Africa,English,English,0,G0722
+P2034,South Africa,South Africa,English,English,0,G0699
+P2035,South Africa,South Africa,English,English,0,G1332
+P2036,South Africa,South Africa,English,English,0,G0078
+P2037,South Africa,South Africa,English,English,0,G0365
+P2038,South Africa,South Africa,English,English,0,G0895
+P2039,South Africa,South Africa,English,English,0,G0538
+P2040,South Africa,South Africa,English,English,0,G0108
+P2041,South Africa,South Africa,English,English,0,G0453
+P2042,South Africa,South Africa,English,English,0,G0316
+P2043,South Africa,South Africa,English,English,0,G0837
+P2044,South Africa,South Africa,English,English,0,G0961
+P2045,South Africa,South Africa,English,English,0,G0099
+P2046,South Africa,South Africa,English,English,0,G0506
+P2047,South Africa,South Africa,English,English,0,G1248
+P2048,South Africa,South Africa,English,English,0,G0822
+P2049,South Africa,South Africa,English,English,0,G0084
+P2050,South Africa,South Africa,English,English,0,G1155
+P2051,South Africa,South Africa,English,English,0,G0069
+P2052,South Africa,South Africa,English,Swahilli,0,G0969
+P2053,Cote D'Ivoire,Cote D'Ivoire,English,French,0,G0481
+P2054,South Africa,South Africa,English/Swahili,English,0,G1092
+P2055,South Africa,South Africa,English,English,0,G0048
+P2056,South Africa,South Africa,English,English,0,G0308
+P2057,South Africa,South Africa,English,English,0,G0364
+P2058,South Africa,South Africa,English,English,0,G1047
+P2059,Ghana,Ghana,English,English,0,G0392
+P2060,Ghana,Ghana,English,English,0,G0392
+P2061,Liberia,USA,English,English,0,G0282
+P2062,Ghana,Ghana,English,English,0,G1140
+P2063,Ghana,Ghana,English,English,0,G0664
+P2064,Ghana,Ghana,English,English,0,G1338
+P2065,Ghana,Ghana,English,English,0,G1445
+P2066,Ghana,Ghana,English,English,0,G1026
+P2067,Ghana,Ghana,English,English,0,G0595
+P2068,Ghana,Ghana,English,English,0,G1030
+P2069,Ghana,Ghana,Twi,English,0,G0644
+P2070,Ghana,Ghana,English,English,0,G0392
+P2071,Ghana,Ghana,English,Twi,0,G0729
+P2072,Ghana,Ghana,English,English,0,G0900
+P2073,Nigeria,Nigeria,English,English,0,G1390
+P2074,Nigeria,Nigeria,English,English,0,G1011
+P2075,Ghana,Ghana,English,English,0,G0305
+P2076,Ghana,Germany,English,English,0,G1076
+P2077,Nigeria,Nigeria,English,English,0,G0906
+P2078,South Africa,South Africa,English,English,0,G1142
+P2079,South Africa,South Africa,English,Afrikaanse,0,G0861
+P2080,South Africa,South Africa,English,Swahili,0,G0583
+P2081,South Africa,South Africa,English,English,0,G0992
+P2082,South Africa,South Africa,Swahili,Swahili,0,G0443
+P2083,South Africa,South Africa,English,English,0,G0571
+P2084,South Africa,South Africa,English,English,0,G1120
+P2085,South Africa,South Africa,English,English,0,G1429
+P2086,South Africa,South Africa,English,English,1,G0450
+P2087,South Africa,South Africa,English,English,1,G0051
+P2088,South Africa,South Africa,English,English,1,G0050
+P2089,South Africa,South Africa,English,English,0,G0449
+P2090,Nigeria,Nigeria,English,English,0,G0236
+P2091,Nigeria,Nigeria,English,English,0,G0504
+P2092,Nigeria,Nigeria,English,English,0,G0812
+P2093,Nigeria,Nigeria,English,English,0,G1023
+P2094,Nigeria,Nigeria,English,English,0,G1175
+P2095,Nigeria,Nigeria,English,English,0,G0894
+P2096,Nigeria,Nigeria,English,English,0,G0892
+P2097,Nigeria,Nigeria,English,English,0,G1265
+P2098,Nigeria,Nigeria,English,English,0,G0125
+P2099,Nigeria,Nigeria,English,English,0,G0769
+P2100,Nigeria,Nigeria,English,English,0,G1108
+P2101,Nigeria,Nigeria,English,English,0,G0158
+P2102,Nigeria,Nigeria,English,English,0,G0287
+P2103,USA,USA,English,English,0,G0249
+P2104,USA,USA,English,English,0,G1018
+P2105,Jamaica,Jamaica,Patoa,English,0,G1057
+P2106,USA,USA,English,English,0,G0814
+P2107,Australia,Australia,English,English,0,G0891
+P2108,USA,USA,English,English,0,G0673
+P2109,USA,USA,English,English,0,G0070
+P2110,France,France,Spanish,Spanish,0,G1170
+P2111,USA,USA,English,English,0,G0120
+P2112,USA,USA,English,English,0,G0848
+P2113,USA,USA,English,English,0,G1016
+P2114,Spain,Spain,English,English,0,G1129
+P2115,Netherlands,Netherlands,Dutch,English,0,G0382
+P2116,USA,USA,English,English,0,G0703
+P2117,Canada,Canada,English,English,0,G1065
+P2118,USA,USA,English,English,0,G0209
+P2119,USA,USA,English,English,0,G0956
+P2120,Ireland,Ireland,English,English,0,G0942
+P2121,USA,USA,English,English,0,G0776
+P2122,USA,USA,English,English,0,G0799
+P2123,Sweden,Sweden,Swedish,English,0,G1096
+P2124,USA,USA,English,English,0,G1058
+P2125,USA,USA,English,English,0,G1113
+P2126,USA,USA,English,English,0,G0663
+P2127,USA,USA,English,English,0,G0934
+P2128,USA,USA,English,English,0,G0292
+P2129,USA,USA,English,English,0,G0615
+P2130,USA,USA,English,English,0,G0789
+P2131,USA,USA,English,English,0,G0055
+P2132,USA,USA,English,English,0,G0968
+P2133,USA,USA,English,English,0,G0671
+P2134,USA,USA,English,English,1,G1444
+P2135,USA,USA,English,English,0,G1042
+P2136,France,USA,English,English,0,G0330
+P2137,Canada,Canada,English,English,0,G0940
+P2138,Canada,Canada,Mandarin,English,0,G1147
+P2139,USA,USA,English,English,0,G0698
+P2140,USA,USA,English,English,0,G0475
+P2141,USA,USA,English,English,0,G0006
+P2142,USA,USA,English,English,0,G1388
+P2143,USA,USA,English,English,0,G1178
+P2144,England,England,English,English,0,G1294
+P2145,USA,USA,English,English,0,G1168
+P2146,USA,USA,English,English,0,G0905
+P2147,USA,USA,English,English,0,G0995
+P2148,USA,USA,English,English,0,G1186
+P2149,Canada,Canada,English,English,0,G0164
+P2150,Finland,Finland,English,English,0,G0165
+P2151,Dominican Republic,Dominican Republic,Spanish,English,0,G0750
+P2152,England,England,English,English,0,G0174
+P2153,Brazil,Brazil,Portuguese,Portuguese,0,G0640
+P2154,Brazil,Spain,Portuguese,English,0,G0032
+P2155,Argentina,Argentina,Spanish,Spanish,0,G0609
+P2156,USA,USA,English,English,0,G1178
+P2157,USA,USA,English,English,0,G1106
+P2158,England,England,English,English,0,G0790
+P2159,USA,USA,English,English,0,G1411
+P2160,USA,USA,English,English,0,G0563
+P2161,Canada,Canada,English,English,0,G1442
+P2162,England,England,English,English,0,G0561
+P2163,USA,USA,English,English,0,G0361
+P2164,USA,USA,English,English,0,G0234
+P2165,USA,USA,English,English,0,G0621
+P2166,USA,USA,English,English,0,G0563
+P2167,USA,USA,English,English,0,G1178
+P2168,USA,USA,English,English,0,G0726
+P2169,USA,USA,English,English,0,G0033
+P2170,England,England,English,English,0,G1107
+P2171,Canada,Canada,English,English,0,G0689
+P2172,England,England,English,English,0,G1293
+P2173,England,England,English,English,0,G0660
+P2174,USA,USA,English,English,0,G1114
+P2175,USA,USA,English,English,0,G0173
+P2176,England,England,English,English,0,G0179
+P2177,USA,USA,English,English,0,G0999
+P2178,Philippines,Philippines,English,English,0,G0462
+P2179,USA,USA,English,English,0,G1396
+P2180,USA,USA,English,English,0,G0901
+P2181,USA,USA,English,English,0,G0127
+P2182,USA,USA,English,English,0,G0869
+P2183,USA,USA,English,English,0,G0670
+P2184,USA,USA,English,English,0,G0777
+P2185,USA,USA,English,English,0,G1417
+P2186,England,USA,English,English,0,G0278
+P2187,India,India,Hindi,Hindi,0,G1174
+P2188,India,India,Telugu,Telugu,0,G1319
+P2189,India,India,Kannada,Kannada,0,G0116
+P2190,India,India,Telugu,Telugu,0,G0778
+P2191,India,India,Hindi,Telugu,0,G1079
+P2192,India,India,Kannada,Kannada,0,G1350
+P2193,India,India,Panjabi,Panjabi,0,G1358
+P2194,India,India,Urmuri,Urmuri,0,G1105
+P2195,India,India,Malayalam,Malayalam,0,G1329
+P2196,India,India,Hindi,Hindi,0,G0509
+P2197,India,India,Telugu,Telugu,0,G0378
+P2198,India,India,Telugu,Telugu,0,G0306
+P2199,India,India,Telugu,Telugu,0,G1167
+P2200,India,India,Marathi,Marathi,0,G1255
+P2201,India,India,Marathi,Marathi,0,G0156
+P2202,India,India,Marathi,Marathi,0,G0156
+P2203,India,India,Bangali,Bangali,0,G1425
+P2204,India,India,Marathi,Marathi,0,G1237
+P2205,India,India,Hindi,Hindi,0,G0559
+P2206,India,India,Hindi,Hindi,0,G1139
+P2207,India,India,Marathi,Hindi,0,G0753
+P2208,India,India,Hindi,Hindi,0,G0502
+P2209,India,India,Bangali,Bangali,0,G1010
+P2210,India,India,Gujarati,Gujarati,0,G1270
+P2211,India,India,Marathi,Marathi,0,G0315
+P2212,India,India,Hindi,Hindi,0,G0194
+P2213,India,India,Tamil,Tamil,0,G0118
+P2214,India,India,Hindi,Hindi,0,G0518
+P2215,India,India,Hindi,Kannada,0,G0352
+P2216,India,India,Kannada,Kannada,0,G1085
+P2217,India,India,Malayalam,Malayalam,0,G0311
+P2218,India,India,Tamil,Tamil,0,G1364
+P2219,India,India,Hindi,Hindi,0,G0150
+P2220,India,India,Hindi,Hindi,0,G1163
+P2221,India,India,Marathi,Malayalam,0,G0433
+P2222,India,India,Malayalam,Malayalam,0,G0311
+P2223,India,India,Hindi,Hindi,0,G0591
+P2224,India,India,Hindi,Hindi,0,G0122
+P2225,India,India,Telugu,Hindi,0,G1184
+P2226,India,India,Panjabi,Panjabi,0,G1369
+P2227,India,India,Panjabi,Panjabi,0,G1369
+P2228,India,India,Panjabi,Panjabi,0,G1163
+P2229,India,India,Panjabi,Panjabi,0,G1163
+P2230,India,India,Panjabi,Panjabi,0,G1163
+P2231,India,India,Tamil,Tamil,0,G0910
+P2232,India,India,Tamil,Tamil,0,G0910
+P2233,India,India,Tamil,Tamil,1,G0096
+P2234,India,India,Telugu,Telugu,0,G1436
+P2235,India,India,Telugu,Telugu,0,G1436
+P2236,India,India,Telugu,Telugu,0,G1402
+P2237,India,India,Hindi,Hindi,0,G0253
+P2238,India,India,Telugu,Telugu,0,G0734
+P2239,India,India,Telugu,Telugu,0,G0388
+P2240,India,India,Telugu,Telugu,0,G1296
+P2241,India,India,Telugu,Telugu,0,G0873
+P2242,India,India,Tamil,Tamil,0,G0260
+P2243,India,India,Hindi,Hindi,0,G0650
+P2244,india,India,Marathi,Hindi,0,G0577
+P2245,India,India,Hindi,Hindi,0,G0580
+P2246,India,India,Telugu,Telugu,0,G1436
+P2247,India,India,Telugu,Telugu,0,G1436
+P2248,India,India,Malayalam,Malayalam,1,G0980
+P2249,India,India,Hindi,Hindi,0,G0740
+P2250,india,India,Panjabi,Panjabi,0,G1163
+P2251,Denmark,Denmark,Danish,Danish,0,G0187
+P2252,Denmark,India,Danish,Danish,0,G0187
+P2253,Denmark,India,Danish,Danish,0,G0572
+P2254,India,India,Telugu,Telugu,0,G0990
+P2255,Finland,Finland,English,English,1,G0353
+P2256,Finland,Finland,English,English,1,G0353
+P2257,Finland,Finland,English,English,1,G0353
+P2258,Finland,Finland,Finnish,Finnish,0,G1407
+P2259,Finland,Finland,Finnish,Finnish,0,G1288
+P2260,Finland,Finland,Finnish,Finnish,0,G0313
+P2261,Finland,Finland,Finnish,Finnish,0,G0470
+P2262,Finland,Finland,Finnish,Finnish,0,G1181
+P2263,Finland,Finland,Finnish,Finnish,0,G1423
+P2264,Finland,Finland,Finnish,Finnish,1,G0667
+P2265,Finland,Finland,Finnish,Finnish,0,G1301
+P2266,Finland,Finland,Finnish,Finnish,0,G0111
+P2267,Finland,Finland,Finnish,Finnish,1,G0281
+P2268,Finland,Finland,Finnish,Finnish,0,G1090
+P2269,Finland,Finland,Finnish,Finnish,0,G0219
+P2270,Finland,Finland,Finnish,Finnish,0,G0219
+P2271,Finland,Finland,Finnish,Finnish,0,G0130
+P2272,Finland,Finland,Finnish,English,0,G0815
+P2273,UK,UK,English,English,0,G1240
+P2274,UK,UK,English,English,0,G0283
+P2275,UK,UK,English,English,0,G0066
+P2276,UK,UK,English,English,0,G0569
+P2277,UK,UK,Spanish,English,0,G0635
+P2278,UK,UK,English,English,0,G1448
+P2279,UK,UK,English,English,1,G0517
+P2280,India,India,Telugu,Telugu,1,G1157
+P2281,India,India,Telugu,Telugu,0,G1436
+P2282,India,India,Kannada,Kannada,0,G0870
+P2283,India,India,Hindi,Hindi,0,G1237
+P2284,India,India,Hindi,Hindi,0,G1232
+P2285,India,India,Tamil,Tamil,0,G0828
+P2286,India,India,Telugu,Telugu,0,G1228
+P2287,India,India,Telugu,Telugu,0,G1228
+P2288,India,India,Telugu,Telugu,1,G0605
+P2289,India,India,Telugu,Telugu,1,G1457
+P2290,India,India,Telugu,Telugu,0,G0030
+P2291,India,India,Telugu,Telugu,0,G0030
+P2292,India,India,Telugu,Telugu,0,G0030
+P2293,India,India,Telugu,Telugu,1,G0380
+P2294,India,India,Telugu,Telugu,0,G0380
+P2295,India,India,Telugu,Telugu,0,G0380
+P2296,India,India,Telugu,Telugu,1,G1188
+P2297,India,India,Telugu,Telugu,1,G0380
+P2298,India,India,Telugu,Telugu,1,G0042
+P2299,India,India,Telugu,Telugu,1,G1188
+P2300,India,India,Hindi,Hindi,1,G1231
+P2301,India,India,Telugu,Telugu,1,G1256
+P2302,India,India,Telugu,Telugu,1,G1256
+P2303,India,India,Telugu,Telugu,1,G0678
+P2304,India,India,Telugu,Telugu,1,G0112
+P2305,India,India,Telugu,Telugu,1,G0768
+P2306,India,India,Telugu,Telugu,1,G0247
+P2307,India,India,Telugu,Telugu,0,G0200
+P2308,India,India,Telugu,Telugu,0,G0795
+P2309,India,India,Telugu,Telugu,1,G0515
+P2310,India,India,Telugu,Telugu,1,G1353
+P2311,India,India,Telugu,Telugu,1,G1166
+P2312,India,India,Telugu,Telugu,1,G0829
+P2313,India,India,Telugu,Telugu,1,G0888
+P2314,India,India,Telugu,Telugu,1,G0030
+P2315,India,India,Telugu,Telugu,1,G1306
+P2316,India,India,Telugu,Telugu,1,G0144
+P2317,India,India,Telugu,Telugu,1,G0077
+P2318,India,India,Telugu,Telugu,1,G0077
+P2319,India,India,Telugu,Telugu,1,G0952
+P2320,India,India,Telugu,Telugu,1,G1410
+P2321,India,India,Telugu,Telugu,1,G0091
+P2322,American,American,English,English,0,G0527
+P2323,American,American,American,English,0,G0007
+P2324,American,American,English,English,0,G0333
+P2325,American,American,English,English,0,G0475
+P2326,Sweden,Swedish,English,English,0,G1096
+P2327,American,American,English,English,0,G0265
+P2328,Brithish,Britain,English,English,0,G0324
+P2329,British,Britain,English,English,0,G0324
+P2330,American,American,English,English,0,G1161
+P2331,American,American,English,English,0,G0800
+P2332,American,American,English,English,0,G0322
+P2333,American,American,English,English,0,G1115
+P2334,American,American,English,English,0,G0868
+P2335,American,American,English,English,0,G0127
+P2336,American,American,English,English,0,G0184
+P2337,American,American,English,English,0,G0799
+P2338,American,American,English,English,0,G0799
+P2339,American,American,English,English,0,G1148
+P2340,Ireland,American,English,English,0,G0589
+P2341,American,American,English,English,0,G1341
+P2342,Brithish,British,English,English,0,G0942
+P2343,American,American,English,English,0,G0695
+P2344,American,American,English,English,0,G0956
+P2345,Argentina,Argentina,Spanish,Spanish,0,G0718
+P2346,Cuba,Cuban,Spanish,Spanish,0,G0132
+P2347,Chile,Chilean,Spanish,Spanish,0,G1279
+P2348,Argentina,Argentina,Spanish,Spanish,0,G0786
+P2349,Argentina,Argentina,Spanish,Spanish,0,G1220
+P2350,Mexican,Mexican,Spanish,Spanish,0,G0245
+P2351,Mexican,Mexican,Spanish,Spanish,0,G0245
+P2352,Chile,Chilean,Spanish,Spanish,1,G0676
+P2353,Argentina,Argentina,Spanish,Spanish,0,G0474
+P2354,Brazil,Brazillian,Portugues,Spanish,0,G0147
+P2355,Peru,Peru,Spanish,Spanish,0,G0186
+P2356,Chile,Chile,Spanish,Spanish,0,G1156
+P2357,Argentina,Argentina,Spanish,Spanish,0,G0325
+P2358,American,American,English,English,0,G0774
+P2359,American,American,English,English,0,G0776
+P2360,English,English,English,English,0,G0277
+P2361,American,American,English,English,0,G0799
+P2362,American,American,English,English,0,G0284
+P2363,American,American,English,English,0,G0896
+P2364,American,American,English,English,0,G0630
+P2365,American,American,English,English,0,G0547
+P2366,American,American,English,English,0,G0703
+P2367,American,American,English,English,0,G0857
+P2368,British,British,English,English,0,G1094
+P2369,American,American,English,English,0,G1178
+P2370,American,American,English,English,0,G0896
+P2371,American,American,English,English,0,G1018
+P2372,American,American,English,English,0,G0800
+P2373,American,American,English,English,0,G0668
+P2374,American,American,English,English,0,G0671
+P2375,American,American,English,English,0,G1187
+P2376,English,English,English,English,0,G0743
+P2377,American,American,English,English,0,G0880
+P2378,American,American,English,English,0,G0033
+P2379,American,American,English,English,0,G0810
+P2380,Spanish,Spanish,Spanish,Spanish,0,G0877
+P2381,American,American,English,English,0,G1378
+P2382,American,American,English,English,0,G1148
+P2383,British,British,English,English,0,G0555
+P2384,Kenyan,Kenyan,English,English,0,G1414
+P2385,American,American,English,English,0,G0182
+P2386,English,British,English,English,0,G0448
+P2387,American,American,English,English,0,G1289
+P2388,American,American,English,English,0,G0264
+P2389,American,American,English,English,0,G1380
+P2390,British,British,English,English,0,G1448
+P2391,American,American,English,English,0,G0905
+P2392,American,American,English,English,0,G0190
+P2393,American,American,English,English,0,G0544
+P2394,American,American,English,English,0,G0934
+P2395,American,American,English,English,0,G1233
+P2396,American,American,English,English,0,G0956
+P2397,British,British,English,English,0,G0358
+P2398,American,American,English,English,0,G0127
+P2399,American,American,English,English,0,G0265
+P2400,British,American,English,English,0,G1104
+P2401,British,British,English,English,0,G0495
+P2402,British,British,English,English,0,G0261
+P2403,American,American,English,English,0,G0229
+P2404,Tanzanian,Tanzanian,Swahili,Swahili,0,G0700
+P2405,English,British,English,English,0,G0660
+P2406,Jamaican,Jamaican,English,English,0,G1057
+P2407,English,English,English,English,0,G0270
+P2408,American,American,English,English,0,G1269
+P2409,Irish,Irish,English,English,0,G0589
+P2410,American,American,English,English,0,G0475
+P2411,British,British,English,English,0,G0278
+P2412,Swedish,Swedish,Swedish,Swedish,0,G1096
+P2413,American,American,English,English,0,G0322
+P2414,American,American,English,English,0,G0726
+P2415,American,American,English,English,0,G0249
+P2416,French,French,French,French,0,G0619
+P2417,American,American,English,English,0,G1439
+P2418,Spanish,Spanish,English,Spanish,0,G1129
+P2419,American,American,English,English,0,G1312
+P2420,American,American,English,English,0,G1053
+P2421,American,American,English,English,0,G0797
+P2422,American,American,English,English,0,G1247
+P2423,English,American,English,English,0,G0561
+P2424,American,American,English,English,0,G0908
+P2425,American,American,English,English,0,G0058
+P2426,American,American,English,English,0,G1215
+P2427,American,American,English,English,0,G1168
+P2428,American,American,English,English,0,G0442
+P2429,American,American,English,English,0,G1373
+P2430,American,American,English,English,0,G0541
+P2431,Portuguese,Portuguese,Portuguese,Portuguese,0,G0885
+P2432,French,French,French,French,0,G1170
+P2433,Liberian,American,English,English,0,G0282
+P2434,Italian,Italian,Italian,Italian,0,G1196
+P2435,Argentine,Argentine,Argentine,Argentine,0,G0718
+P2436,American,American,English,English,0,G0038
+P2437,Ukrainian,Ukrainian,Ukrainian,Ukrainian,0,G0759
+P2438,American,American,English,English,0,G0542
+P2439,American,American,English,English,0,G1440
+P2440,South African,South African,English,English,0,G0506
+P2441,American,,English,English,0,G1280
+P2442,American,American,English,English,0,G0868
+P2443,Argentina,Argentina,Spanish,Spanish,0,G0474
+P2444,American,American,English,English,0,G1115
+P2445,American,American,English,English,0,G0799
+P2446,American,American,English,English,0,G0868
+P2447,Chile,Chile,Spanish,Spanish,0,G1156
+P2448,Brazil,Brazillian,Portugues,Spanish,0,G0147
+P2449,Argentina,Argentina,Spanish,Spanish,0,G0786
+P2450,Chile,Chilean,Spanish,Spanish,1,G0676
+P2451,Peru,Peru,Spanish,Spanish,0,G0186
+P2452,American,,English,English,0,G1280
+P2453,American,American,English,English,0,G0863
+P2454,American,American,English,spanish,0,G0896
+P2455,American,American,English,English,0,G0868
+P2456,American,American,English,English,0,G0475
+P2457,British,British,English,English,0,G0278
+P2458,American,American,English,English,0,G0547
+P2459,American,American,English,English,0,G0880
+P2460,American,American,English,English,0,G0127
+P2461,American,American,English,English,0,G0544
+P2462,American,American,English,English,0,G0799
+P2463,American,American,English,English,0,G0184
+P2464,American,American,English,English,0,G0671
+P2465,American,American,English,English,0,G0045
+P2466,Indian,Indian,Hindi,Hindi,0,G1102
+P2467,USA,USA,English,English,0,G1186
+P2468,USA,USA,English,English,0,G1186
+P2469,USA,USA,English,English,0,G1186
+P2470,USA,USA,English,English,0,G1217
+P2471,USA,USA,English,English,0,G0490
+P2472,USA,USA,English,English,0,G0864
+P2473,USA,USA,English,English,0,G0302
+P2474,USA,USA,English,English,0,G0514
+P2475,USA,USA,English,English,0,G0943
+P2476,USA,USA,English,English,0,G1242
+P2477,USA,USA,English,English,0,G0982
+P2478,USA,USA,English,English,1,G1109
+P2479,USA,USA,English,English,0,G0534
+P2480,USA,USA,English,English,0,G1013
+P2481,USA,USA,English,English,0,G1013
+P2482,USA,USA,English,English,0,G0528
+P2483,USA,USA,English,English,0,G0655
+P2484,USA,USA,English,English,0,G0578
+P2485,USA,USA,English,English,0,G0725
+P2486,USA,USA,English,English,0,G0638
+P2487,USA,USA,English,English,0,G0291
+P2488,USA,USA,English,English,0,G1347
+P2489,USA,USA,English,English,0,G0715
+P2490,USA,USA,English,English,0,G0850
+P2491,USA,USA,English,English,0,G0008
+P2492,USA,USA,English,English,0,G0487
+P2493,USA,USA,English,English,0,G1067
+P2494,USA,USA,English,English,0,G1260
+P2495,USA,USA,English,English,0,G0230
+P2496,USA,USA,English,English,0,G0809
+P2497,USA,USA,English,English,0,G0267
+P2498,USA,USA,English,English,0,G0749
+P2499,USA,USA,English,English,0,G0930
+P2500,Lithuania,Lithuania,Lithuanian,Lithuanian,0,G1277
+P2501,France,France,French,English,0,G0358
+P2502,France,France,Spanish,French,0,G1170
+P2503,Turkey,Turkey,Turkish,Turkish ,0,G0327
+P2504,Turkey,Turkey,Turkish,Turkish,0,G1349
+P2505,Turkey,Turkey,Turkish,Turkish ,0,G1460
+P2506,Ethiopia,Ethiopia,Amharic,Amharic,1,G0760
+P2507,Ethiopia,Ethiopia,Amharic,Amharic,0,G0760
+P2508,Ethiopia,Ethiopia,Amharic,Amharic,0,G0760
+P2509,Ethiopia,Ethiopia,Amharic,Amharic,0,G1176
+P2510,Ethiopia,Ethiopia,Amharic,Amharic,0,G1176
+P2511,Ethiopia,Ethiopia,Amharic,Amharic,0,G1176
+P2512,Ethiopia,Ethiopia,Amharic,Amharic,0,G0987
+P2513,Ethiopia,Ethiopia,Amharic,Amharic,0,G0987
+P2514,Ethiopia,Ethiopia,Amharic,Amharic,0,G0987
+P2515,Ethiopia,Ethiopia,Amharic,Amharic,0,G0845
+P2516,Ethiopia,Ethiopia,Amharic,Amharic,0,G0845
+P2517,Ethiopia,Ethiopia,Amharic,Amharic,0,G0845
+P2518,Ethiopia,Ethiopia,Amharic,Amharic,0,G0845
+P2519,Ethiopia,Ethiopia,Amharic,Amharic,0,G0845
+P2520,Ethiopia,Ethiopia,Amharic,Amharic,0,G0845
+P2521,Ethiopia,Ethiopia,Amharic,Amharic,0,G0239
+P2522,Italy ,Italy ,Italian ,Italian ,0,G0626
+P2523,Italy ,Italy,Italian ,Italian ,0,G0626
+P2524,Italy ,Italy,Italian ,Italian ,0,G0626
+P2525,Italy ,Italy,Italian ,Italian ,0,G0626
+P2526,Italy ,Italy,Italian ,Italian ,0,G0626
+P2527,Italy,Italy,Italian ,Italian ,0,G0626
+P2528,Italy,USA,English ,English ,0,G0540
+P2529,Italy,USA,English,English ,0,G0540
+P2530,USA,USA,English ,English ,0,G0540
+P2531,USA,USA,English,English ,0,G1185
+P2532,USA,USA,English,English ,0,G1185
+P2533,USA,USA,English,English ,0,G1185
+P2534,USA,USA,English ,English ,0,G1185
+P2535,USA,USA,English,English ,0,G0478
+P2536,USA,USA,English,English ,0,G0478
+P2537,USA,USA,English,English ,0,G0478
+P2538,USA,USA,English ,English ,0,G0478
+P2539,USA,USA,English,English ,0,G0478
+P2540,USA,USA,English ,English ,0,G0478
+P2541,Italy ,Italy,Italian,Italian,0,G1162
+P2542,Italy ,Italy,Italian,Italian,0,G1162
+P2543,Italy ,Italy,Italian,Italian,0,G1162
+P2544,Italy,Italy,Italian,Italian,0,G1162
+P2545,Italy,Italy,Italian,Italian,0,G1162
+P2546,Italy,Italy,Italian,Italian,0,G1162
+P2547,Italy,Italy,Italian,English ,0,G1146
+P2548,Italy,Italy,Italian,Italian ,0,G1146
+P2549,Italy,Italy,English ,Italian ,0,G1146
+P2550,Italy,Italy,Italian,Italian ,0,G0831
+P2551,Italy,Italy,Italian,Italian ,0,G0831
+P2552,Italy,Italy,Italian ,Italian ,0,G0831
+P2553,Russia ,Russia ,Russian,Russian,0,G0730
+P2554,Russia ,Russia ,Russian,English,0,G0730
+P2555,Russia ,Russia ,Russian,English,0,G0730
+P2556,Russia,Russia,English,Russian ,0,G0379
+P2557,Irish-Australian,Ireland,English,English,0,G0550
+P2558,Irish-Australian,Ireland,English,English,0,G0550
+P2559,Ireland,Ireland,English,English,0,G0550
+P2560,UK,UK,English,English,0,G1227
+P2561,UK,UK,English,English,0,G1227
+P2562,UK,UK,English,English,0,G1227
+P2563,UK,UK,English,English,0,G1227
+P2564,UK,UK,English,English,0,G1018
+P2565,UK,UK,English,,0,G1018
+P2566,UK,UK,English,,0,G1018
+P2567,UK,UK,English,English,0,G1033
+P2568,UK,UK,English,English,0,G1033
+P2569,UK,UK,English,English,0,G1033
+P2570,UK,Ireland,English,English,0,G0393
+P2571,UK,UK,English,English,0,G0393
+P2572,UK,UK,English,English,0,G0393
+P2573,UK,Ireland,English,English,0,G0393
+P2574,Ireland,UK,English,English,0,G0393
+P2575,Ireland,UK,English,English,0,G0393
+P2576,Ireland,Ireland,English,English,0,G0393
+P2577,UK,UK,English,English,0,G0393
+P2578,UK,Ireland,English,English,0,G0393
+P2579,Ireland ,Ireland,English,English,0,G0494
+P2580,Ireland ,Ireland,English,English,0,G0494
+P2581,Ireland,Ireland,English,English,0,G0494
+P2582,Pakistan,Pakistan,Urdu,Urdu,0,G0198
+P2583,Pakistan,Pakistan,Urdu,Urdu,0,G0417
+P2584,Pakistan,Pakistan,Urdu,Urdu,1,G0445
+P2585,Pakistan,Pakistan,Urdu,Urdu,0,G0251
+P2586,Pakistan,Pakistan,Urdu,Urdu,0,G0251
+P2587,Pakistan,Pakistan,Urdu,Urdu,0,G0040
+P2588,Pakistan,Pakistan,Urdu,Urdu,0,G0922
+P2589,Pakistan,Pakistan,Urdu,Urdu,0,G1359
+P2590,Pakistan,Pakistan,Urdu,Urdu,0,G1383
+P2591,Pakistan,Pakistan,Punjabi,Urdu,0,G0627
+P2592,Pakistan,Pakistan,Urdu,Urdu,0,G0208
+P2593,Pakistan,Pakistan,Urdu,Urdu,0,G1431
+P2594,Pakistan,Pakistan,Urdu,English,0,G0907
+P2595,Pakistan,Pakistan,Urdu,Urdu,0,G1133
+P2596,Pakistan,Pakistan,Urdu,Urdu,0,G0274
+P2597,Pakistan,Pakistan,Urdu,Urdu,0,G0274
+P2598,Pakistan,Pakistan,Urdu,Urdu,0,G0931
+P2599,Pakistan,Pakistan,Urdu,Urdu,0,G0318
+P2600,Pakistan,Pakistan,Urdu,Urdu,1,G0983
+P2601,Pakistan,Pakistan,Urdu,Urdu,0,G0154
+P2602,Pakistan,Pakistan,Sindhi,Urdu,0,G0374
+P2603,Pakistan,Pakistan,English,English,0,G0499
+P2604,Pakistan,Pakistan,Urdu,Urdu,0,G0833
+P2605,Pakistan,Pakistan,Urdu,Urdu,0,G0601
+P2606,Pakistan,Pakistan,Urdu,Urdu,0,G0593
+P2607,Pakistan,Pakistan,Urdu,Urdu,0,G0593
+P2608,USA,USA,English,English,0,G0948
+P2609,USA,USA,English,English,0,G0934
+P2610,USA,USA,English,English,0,G0390
+P2611,USA,USA,English,English,0,G0390
+P2612,USA,USA,English,English,0,G0939
+P2613,USA,USA,English,English,0,G1289
+P2614,USA,USA,English,English,0,G0875
+P2615,USA,USA,English,English,0,G0875
+P2616,USA,USA,English,English,0,G0673
+P2617,USA,USA,English,English,0,G0673
+P2618,USA,USA,English,English,0,G1280
+P2619,USA,USA,English,English,0,G1280
+P2620,USA,USA,English,English,0,G0278
+P2621,USA,USA,English,English,0,G0726
+P2622,USA,USA,English,English,0,G0726
+P2623,USA,USA,English,English,0,G0434
+P2624,USA,USA,English,English,0,G0570
+P2625,USA,USA,English,English,0,G0687
+P2626,USA,USA,English,English,0,G1236
+P2627,USA,USA,English,English,0,G1299
+P2628,USA,USA,English,English,0,G0942
+P2629,USA,USA,English,English,0,G0863
+P2630,USA,USA,English,English,0,G0863
+P2631,USA,USA,English,English,0,G0799
+P2632,USA,USA,English,English,0,G0703
+P2633,USA,USA,English,English,0,G0703
+P2634,USA,USA,English,English,0,G0703
+P2635,USA,USA,English,English,0,G0492
+P2636,USA,USA,English,English,0,G0235
+P2637,USA,USA,English,English,0,G0628
+P2638,USA,USA,English,English,0,G0046
+P2639,USA,USA,English,English,0,G0431
+P2640,USA,USA,English,English,0,G0148
+P2641,USA,USA,English,English,0,G0976
+P2642,USA,USA,English,English,0,G0976
+P2643,USA,USA,English,English,0,G0957
+P2644,USA,USA,English,English,0,G1412
+P2645,USA,USA,English,English,0,G0562
+P2646,USA,USA,English,English,0,G0369
+P2647,USA,USA,English,English,0,G1415
+P2648,UK,UK,English,English,0,G0277
+P2649,UK,UK,English,English,0,G0277
+P2650,UK,UK,English,English,0,G0277
+P2651,UK,UK,English,English,0,G0179
+P2652,UK,UK,English,English,0,G0179
+P2653,UK,UK,English,English,0,G0179
+P2654,UK,UK,English,English,0,G0179
+P2655,UK,UK,English,English,0,G0179
+P2656,UK,UK,English,English,0,G0179
+P2657,UK,UK,English,English,0,G0635
+P2658,UK,UK,English,English,0,G0635
+P2659,UK,UK,English,English,0,G0635
+P2660,UK,UK,English,English,0,G1223
+P2661,UK,UK,English,English,0,G1223
+P2662,UK,UK,English,English,0,G1187
+P2663,UK,UK,English,English,0,G0945
+P2664,UK,UK,English,English,0,G0679
+P2665,UK,UK,English,English,0,G0668
+P2666,UK,UK,English,English,0,G0830
+P2667,UK,UK,English,English,0,G0249
+P2668,UK,UK,English,English,0,G0249
+P2669,UK,UK,English,English,0,G1424
+P2670,UK,UK,English,English,0,G0569
+P2671,UK,UK,English,English,0,G1117
+P2672,UK,UK,English,English,0,G0788
+P2673,UK,UK,English,English,0,G1325
+P2674,UK,UK,English,English,0,G1325
+P2675,UK,UK,English,English,0,G0131
+P2676,UK,UK,English,English,0,G1158
+P2677,UK,UK,English,English,0,G1100
+P2678,UK,UK,English,English,0,G0476
+P2679,UK,UK,English,English,0,G0476
+P2680,UK,UK,English,English,0,G0804
+P2681,UK,UK,English,English,0,G0970
+P2682,UK,UK,English,English,0,G0117
+P2683,UK,UK,English,English,0,G1227
+P2684,UK,UK,English,English,0,G0738
+P2685,Ireland,Ireland,English,English,0,G0393
+P2686,Ireland,Ireland,English,English,0,G0735
+P2687,Ireland,Ireland,English,English,0,G0517
+P2688,Ireland,Ireland,English,English,0,G0517
+P2689,Ireland,Ireland,English,English,0,G0085
+P2690,Ireland,Ireland,English,English,0,G0942
+P2691,Ireland,Ireland,English,English,0,G0942
+P2692,Ireland,Ireland,English,English,0,G0255
+P2693,Ireland,Ireland,English,English,0,G0255
+P2694,Ireland,Ireland,English,English,0,G0255
+P2695,Ireland,Ireland,English,English,0,G0430
+P2696,Ireland,Ireland,English,English,0,G0731
+P2697,Ireland,Ireland,English,English,0,G1344
+P2698,Ireland,Ireland,English,English,0,G0543
+P2699,France,France,French,French,0,G0285
+P2700,France,France,French,French,0,G1028
+P2701,France,France,English,English,0,G1191
+P2702,France,France,French,French,0,G0944
+P2703,France,France,English,French,0,G1399
+P2704,France,France,English,French,0,G0256
+P2705,France,France,English,French,0,G1191
+P2706,Austria,USA,English,English,0,G0703
+P2707,Austria,USA,English,English,0,G0703
+P2708,Austria,USA,English,English,0,G0703
+P2709,Austria,Austria,English,English,0,G1337
+P2710,Austria,Austria,English,English,0,G1337
+P2711,Austria,Austria,English,English,0,G0300
+P2712,Austria,Austria,English,Dutch,0,G0300
+P2713,Austria,Austria,Dutch,Dutch,0,G0770
+P2714,Austria,Austria,English,English,0,G1438
+P2715,Austria,Austria,French,English,0,G0545
+P2716,Spain,Spain,Spanish,English,0,G0419
+P2717,Spain,Spain,English,Spanish,0,G0877
+P2718,Itlay,Itlay,English,English,0,G1203
+P2719,Itlay,Itlay,English,English,0,G0011
+P2720,Itlay,Itlay,English,English,0,G0585
+P2721,Itlay,Itlay,English,English,0,G0585
+P2722,Itlay,Itlay,English,English,0,G0619
+P2723,Itlay,Itlay,English,Italian,0,G0334
+P2724,Itlay,Itlay,English,English,0,G0105
+P2725,Itlay,Itlay,English,English,0,G0105
+P2726,Monaco,Monaco,English,English,0,G0095
+P2727,Monaco,Monaco,English,English,0,G0095
+P2728,Greece,Greece,English,English,0,G1183
+P2729,Sweden,Sweden,English,English,0,G0602
+P2730,Bangladesh,Bangladesh,Bangla,Bangla,0,G1367
+P2731,Bangladesh,Bangladesh,Bangla,Bangla,0,G1367
+P2732,Pakistan,Pakistan,Urdu,Urdu,0,G0593
+P2733,Pakistan,Pakistan,Urdu,Urdu,0,G0593
+P2734,Pakistan,Pakistan,Urdu,Urdu,0,G0593
+P2735,Pakistan,Pakistan,Urdu,Urdu,0,G0593
+P2736,Bangladesh,Bangladesh,Bangla,Bangla,0,G0513
+P2737,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2738,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2739,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2740,Bangladesh,England,Bangla,Bangla,0,G0486
+P2741,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2742,Bangladesh,Bangladesh,Bangla,Bangla,0,G1199
+P2743,Bangladesh,Bangladesh,English,English,0,G1199
+P2744,Bangladesh,Bangladesh,Bangla,Banngla,0,G1194
+P2745,Bangladesh,Bangladesh,Bangla,Banngla,0,G1194
+P2746,Japan,Japan,Bangla,English,0,G1137
+P2747,Japan,Japan,Bangla,English,0,G1137
+P2748,Japan,Japan,English,English,0,G1137
+P2749,Bangladesh,Japan,Bangla,English,0,G1137
+P2750,Bangladesh,Japan,Bangla,English,0,G1137
+P2751,Bangladesh,Bangladesh,Bangla,Banngla,0,G0223
+P2752,Bangladesh,Bangladesh,Bangla,Banngla,0,G0223
+P2753,Bangladesh,Bangladesh,Bangla,Banngla,0,G0401
+P2754,Bangladesh,Bangladesh,Bangla,Banngla,0,G0612
+P2755,Bangladesh,Bangladesh,Bangla,Banngla,0,G1343
+P2756,Bangladesh,Bangladesh,Bangla,Banngla,1,G1205
+P2757,Bangladesh,Bangladesh,Bangla,Bangla,1,G0599
+P2758,Bangladesh,Bangladesh,Bangla,Bangla,1,G1032
+P2759,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2760,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2761,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2762,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2763,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2764,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2765,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2766,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2767,Bangladesh,Bangladesh,Bangla,Bangla,0,G0653
+P2768,Bangladesh,Bangladesh,Bangla,Bangla,0,G0489
+P2769,Bangladesh,Bangladesh,Bangla,Bangla,0,G0489
+P2770,Bangladesh,Bangladesh,Bangla,Bangla,0,G0489
+P2771,Bangladesh,Bangladesh,Bangla,Bangla,0,G0489
+P2772,Bangladesh,Bangladesh,Bangla,Bangla,1,G1307
+P2773,Bangladesh,Bangladesh,Bangla,Bangla,0,G1384
+P2774,Bangladesh,Bangladesh,Bangla,Bangla,0,G1384
+P2775,Bangladesh,Bangladesh,Bangla,Bangla,1,G0997
+P2776,India,India,Hindi,Hindi,0,G0556
+P2777,India,India,Hindi,Hindi,0,G0409
+P2778,India,India,Hindi,English,0,G0181
+P2779,China,China,Mandarin,Mandarin,1,G0025
+P2780,Vietnam,Canada,Vietnamese,English,1,G0039
+P2781,Canada,Canada,English,English,1,G0039
+P2782,Ameica,America,English,English,1,G0846
+P2783,Ameica,America,English,English,1,G0276
+P2784,Ameica,America,English,English,1,G0141
+P2785,China,America,English,English,0,G0141
+P2786,Ameica,America,English,English,1,G0482
+P2787,Ameica,America,English,English,1,G0482
+P2788,America,America,English,English,1,G0482
+P2789,India,Indian,Hindi,Hindi,0,G0933
+P2790,Indian,Indian,Hindi,Hindi,0,G0933
+P2791,America,America,English,English,1,G1435
+P2792,India,India,English,English,0,G1177
+P2793,India,India,English,English,0,G0580
+P2794,India,India,English,English,0,G0580
+P2795,India,India,English,English,0,G0315
+P2796,India,India,English,English,0,G0315
+P2797,Bangladesh,Bangladesh,Bangla,Bangla,0,G0651
+P2798,Bangladesh,Bangladesh,Bangla,Bangla,0,G0651
+P2799,Bangladesh,Bangladesh,Bangla,Bangla,0,G0136
+P2800,Bangladesh,Bangladesh,Bangla,Bangla,0,G1447
+P2801,Bangladesh,Bangladesh,Bangla,Bangla,0,G1447
+P2802,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2803,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2804,Bangladesh,Bangladesh,Bangla,Bangla,0,G0486
+P2805,Bangladesh,England,Bangla,Bangla,0,G0486
+P2806,India,India,Bangla,Bangla,0,G0761
+P2807,India,India,Bangla,Bangla,0,G0415
+P2808,India,India,Bangla,Bangla,0,G0089
+P2809,India,India,Hindi,English,0,G1271
+P2810,India,India,Hindi,Hindi,0,G0820
+P2811,India,India,English,English,0,G0289
+P2812,India,India,English,English,0,G0289
+P2813,India,India,English,English,0,G1300
+P2814,Bangladesh,Bangladesh,Bangla,Bangla,0,G0136
+P2815,India,India,Hindi,Hindi,0,G1300
+P2816,India,India,Hindi,English,0,G1300
+P2817,India,India,English,Hindi,0,G1300
+P2818,Bangladesh,Bangladesh,Bangla,Bangla,0,G0489
+P2819,India,India,Hindi,Hindi,0,G1300
+P2820,India,India,Hindi,English,0,G1300
+P2821,India,India,Hindi,Hindi,0,G1300
+P2822,India,India,Hindi,English,0,G1300
+P2823,India,India,Hindi,Hindi,0,G1300
+P2824,India,India,English,Hindi,0,G1300
+P2825,India,India,English,Hindi,0,G1300
+P2826,India,India,Hindi,English,0,G1300
+P2827,India,India,Hindi,English,0,G1300
+P2828,India,India,Tamil,Tamil,1,G1041
+P2829,India,India,Malayalam,Malayalam,1,G0531
+P2830,India,India,Malayalam ,Tamil,1,G0803
+P2831,India,India,Malayalam ,Malayalam ,1,G0803
+P2832,India,India,Tamil,Tamil,0,G1195
+P2833,India,India,Tamil,Tamil,0,G1195
+P2834,India,India,Tamil,Tamil,1,G0909
+P2835,India,India,Tamil,Tamil,1,G0335
+P2836,India,India,Tamil,Tamil,1,G0335
+P2837,India,India,English,English,0,G0466
+P2838,India,India,Hindi,English,0,G0466
+P2839,India,India,English,Hindi,0,G0466
+P2840,India,India,Malayalam ,Malayalam ,1,G0803
+P2841,India,India,Hindi,English,0,G0466
+P2842,India,India,Hindi,English,0,G0910
+P2843,India,India,Hindi,Tamil,0,G0910
+P2844,India,India,Hindi,Hindi,0,G0342
+P2845,England,England,English,English,0,G0277
+P2846,England,England,English,English,0,G0277
+P2847,America,America,English,English,0,G0547
+P2848,Korea,Korean,Korean,Korean,0,G0565
+P2849,England,England,English,English,0,G0701
+P2850,England,England,English,English,0,G0393
+P2851,England,England,English,English,0,G1117
+P2852,China,China,Chinese,English,0,G0618
+P2853,Israel,Israel,English,English,0,G1130
+P2854,Palestin,Palestine,English,English,0,G0537
+P2855,Japan,Japan,Japanese,Japanese,0,G1310
+P2856,America,America,English,English,0,G0668
+P2857,America,America,English,English,0,G1413
+P2858,America,America,English,English,0,G1413
+P2859,America,America,English,English,0,G0623
+P2860,America,America,English,English,0,G0941
+P2861,America,America,English,English,0,G0891
+P2862,America,America,English,English,0,G0802
+P2863,America,America,English,English,0,G1396
+P2864,America,America,English,English,0,G1396
+P2865,America,America,English,English,0,G1396
+P2866,Italy,Switzerland,English,English,0,G1203
+P2867,Italy,Italy,English,Italian,0,G0334
+P2868,Italy,Italy,Italian,Italian,0,G0334
+P2869,Italy,Italy,English,English,0,G1154
+P2870,India,India,bangla,bangla,0,G0606
+P2871,India,India,bangla,bangla,0,G1256
+P2872,India,India,bangla,bangla,0,G1256
+P2873,India,India,bangla,bangla,0,G0688
+P2874,India,India,bangla,bangla,0,G0887
+P2875,India,India,bangla,bangla,0,G0878
+P2876,India,India,bangla,bangla,0,G0764
+P2877,India,India,Bangla,Bangla,0,G0889
+P2878,India,India,Bangla,Bangla,0,G1443
+P2879,India,India,Bangla,Bangla,0,G0258
+P2880,India,India,Bangla,Bangla,0,G1387
+P2881,India,India,Bangla,English,0,G0594
+P2882,Bangladesh,Bangladesh,Bangla,English,0,G0009
+P2883,Thailand,Thailand,English,English,0,G1022
+P2884,India,India,Hindi,Hindi,0,G0611
+P2885,India,India,Hindi,Hindi,0,G0611
+P2886,India,India,Hindi,Hindi,0,G0611
+P2887,India,India,Hindi,English,0,G0181
+P2888,Bangladesh,Bangladesh,Bangla,Bangla,0,G0596
+P2889,America,America,English,English,0,G0529
+P2890,Greece,Greece,English,Greek,0,G0974
+P2891,America,America,English,English,0,G0017
+P2892,England,England,English,English,0,G0179
+P2893,Australia,Australia,English,English,0,G1100
+P2894,America,America,English,English,0,G0681
+P2895,America,America,English,English,0,G0553
+P2896,America,America,English,English,0,G0104

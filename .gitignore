@@ -1,0 +1,12 @@
+# data and generated files: the dataset is distributed only through Hugging Face
+data/
+attack_audio/
+src/cache/
+src/results/
+src/analyze_trials_legacy.py
+figures/
+third_party/
+__pycache__/
+*.pyc
+.venv*/
+runs/
