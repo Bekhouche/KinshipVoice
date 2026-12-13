@@ -23,7 +23,7 @@ This repository contains:
 The code is built on [TysirAI](https://github.com/tysirai/tysirai). The two protocols, the
 speaker models and every trained system of the paper are part of its voice pack: they are
 evaluated with `tysirai evaluate` and trained with `tysirai train`, and
-`scripts/tysirai_paper.py` checks that TysirAI gives the paper's numbers. The scripts in
+`scripts/tysirai_paper.py` compares what TysirAI gives with the paper's numbers. The scripts in
 `src/` cover what TysirAI does not (controls, attacks, countermeasure, language and age
 models, bootstraps, region and split analyses); they read embeddings computed with the
 TysirAI speaker models.
@@ -72,16 +72,19 @@ tysirai train $RECIPES/affine-ecapa-matched.yaml --out runs/affine-ecapa --seed 
 tysirai evaluate file://runs/affine-ecapa/model --protocol voice/kinship-matched@v1
 ```
 
-Every system at once, compared with the paper (exit status 1 if a number differs):
+Every system at once, compared with the paper (exit status 1 if a number is out of bound):
 
 ```bash
 OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=1 python scripts/tysirai_paper.py
 ```
 
-With PyTorch 2.7.1 and these thread settings, every system gives the paper's EER, except the
-TripletNet of Sun et al.: the paper code standardizes test negatives with the statistics of
-the training negatives, which depends on the label, while TysirAI uses the child statistics
-for every clip (up to 0.006 EER apart). To evaluate your own model, give it the output
+The zero-shot models give the paper's EER. The trained heads are within 0.02 EER of it: TysirAI
+computes its own embeddings, which match those of the paper to a cosine similarity above
+0.9999997, and training a head amplifies these last-bit differences. Trained on the paper's
+own embeddings, with PyTorch 2.7.1 and these thread settings, the heads give its EER exactly,
+except the TripletNet of Sun et al.: the paper code standardizes test negatives with the
+statistics of the training negatives, which depends on the label, while TysirAI uses the
+child statistics for every clip (up to 0.006 EER apart). To evaluate your own model, give it the output
 `prediction` (a speaker embedding, scored by cosine) or the outputs `left` and `right` with a
 `score` method, and run `tysirai evaluate` on the two protocols. See the TysirAI
 documentation: [protocols](https://github.com/tysirai/tysirai/blob/main/docs/protocols.md),
@@ -206,8 +209,8 @@ How exactly the numbers come back:
   0.99999).
 - **Trained systems** reproduce to the last digit, probes and family bootstrap included,
   when given the paper's embeddings. Embeddings re-extracted with other library versions
-  differ in the fifth decimal, which leaves the Euclidean affine baseline unchanged but
-  moves the adversarial and null-space systems by up to about 0.02 EER, within their
+  differ in the fifth decimal, which moves the Euclidean affine baseline by at most one
+  trial but the adversarial and null-space systems by up to about 0.02 EER, within their
   seed-to-seed spread. Run them on the CPU (`CUDA_VISIBLE_DEVICES=""`), as in the paper.
 - **Resampled splits and held-out languages** use the hash fallback for negatives, so
   their per-fold numbers can differ slightly from those of the paper.
